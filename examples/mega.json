@@ -1,0 +1,28 @@
+{
+  "board": "mega2560-r3",
+  "components": [
+    {
+      "id": "status",
+      "kind": "led",
+      "pwm": true,
+      "pins": {
+        "A": "44"
+      }
+    },
+    {
+      "id": "start",
+      "kind": "button"
+    },
+    {
+      "id": "dial",
+      "kind": "potentiometer",
+      "pins": {
+        "SIG": "A15"
+      }
+    },
+    {
+      "id": "temperature",
+      "kind": "ds18b20"
+    }
+  ]
+}

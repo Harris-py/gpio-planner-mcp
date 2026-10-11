@@ -1,0 +1,55 @@
+{
+  "board": "esp32-devkitc-v4-wroom32e-n4",
+  "components": [
+    {
+      "address": 60,
+      "id": "status",
+      "kind": "led",
+      "pins": {},
+      "pwm": true,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 60,
+      "id": "start",
+      "kind": "button",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 60,
+      "id": "dial",
+      "kind": "potentiometer",
+      "pins": {
+        "SIG": "VP"
+      },
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 118,
+      "id": "climate",
+      "kind": "bme280-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 35,
+      "id": "light",
+      "kind": "bh1750-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    }
+  ],
+  "preserve_jtag": true,
+  "preserve_usb": true,
+  "reserved_pins": []
+}

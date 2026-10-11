@@ -1,0 +1,156 @@
+{
+  "adc_bits": 12,
+  "assumptions": [
+    "Electrical scenario only: compiled firmware and MCU instructions are not executed.",
+    "Ideal nominal supplies; GPIO drive resistance 25 ohm; ambient 27 C.",
+    "Rail currents include modeled external loads and GPIO output currents; MCU quiescent current, driver losses, regulator losses and unmodeled onboard parts are excluded.",
+    "Illustrative red LED Shockley model: IS=1e-20 A, N=2, RS=5 ohm, CJO=10 pF; not fitted to a part.",
+    "Button pull-up is nominal 30k Uno / 45k S3, switch 0.1 ohm on / 1e12 ohm off; no bounce.",
+    "Potentiometer is 10k linear with 0.001 ohm endpoint floor; ADC input 1 Gohm + 10 pF.",
+    "Sensor and OLED are constant power-supply current loads with idle released digital pins; no OneWire, I2C, temperature, display or firmware behavior is simulated.",
+    "ADC codes use ideal full-scale logic voltage and 10/12 bits; no calibration or attenuation model.",
+    "climate: 10 mA constant load at 3.3 V.",
+    "light: 5 mA constant load at 3.3 V."
+  ],
+  "duration_s": 0.04,
+  "logic_v": 3.3,
+  "maximum_step_s": 6.666666666666667e-06,
+  "signals": [
+    {
+      "name": "rail_3.3_current",
+      "role": "supply_current",
+      "unit": "A",
+      "vector": "-i(vrail_3_3)"
+    },
+    {
+      "name": "rail_5.0_current",
+      "role": "supply_current",
+      "unit": "A",
+      "vector": "-i(vrail_5_0)"
+    },
+    {
+      "name": "status_gpio_voltage",
+      "role": "gpio_output",
+      "unit": "V",
+      "vector": "v(n10)"
+    },
+    {
+      "name": "status_led_voltage",
+      "role": "led",
+      "unit": "V",
+      "vector": "v(n35)"
+    },
+    {
+      "name": "status_current",
+      "role": "led_current",
+      "unit": "A",
+      "vector": "-i(vdrive_status)"
+    },
+    {
+      "name": "start_voltage",
+      "role": "button_input",
+      "unit": "V",
+      "vector": "v(n9)"
+    },
+    {
+      "name": "dial_voltage",
+      "role": "analog_input",
+      "unit": "V",
+      "vector": "v(n23)"
+    },
+    {
+      "name": "climate_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n34)"
+    },
+    {
+      "name": "climate_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n33)"
+    },
+    {
+      "name": "climate_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n25)"
+    },
+    {
+      "name": "light_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n34)"
+    },
+    {
+      "name": "light_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n33)"
+    },
+    {
+      "name": "light_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n25)"
+    }
+  ],
+  "terminal_nodes": {
+    "board:0": "n1",
+    "board:1": "n2",
+    "board:10": "n3",
+    "board:11": "n4",
+    "board:12": "n5",
+    "board:13": "n6",
+    "board:14": "n7",
+    "board:15": "n8",
+    "board:16": "n9",
+    "board:17": "n10",
+    "board:18": "n11",
+    "board:19": "n12",
+    "board:2": "n13",
+    "board:21": "n34",
+    "board:22": "n33",
+    "board:23": "n14",
+    "board:25": "n15",
+    "board:26": "n16",
+    "board:27": "n17",
+    "board:3": "n18",
+    "board:32": "n19",
+    "board:33": "n20",
+    "board:34": "n21",
+    "board:35": "n22",
+    "board:36": "n23",
+    "board:39": "n24",
+    "board:3V3": "n25",
+    "board:4": "n26",
+    "board:5": "n27",
+    "board:5V": "n28",
+    "board:6": "n29",
+    "board:7": "n30",
+    "board:8": "n31",
+    "board:9": "n32",
+    "board:GND": "0",
+    "c_climate:GND": "0",
+    "c_climate:SCL": "n33",
+    "c_climate:SDA": "n34",
+    "c_climate:VCC": "n25",
+    "c_dial:HIGH": "n25",
+    "c_dial:LOW": "0",
+    "c_dial:WIPER": "n23",
+    "c_light:GND": "0",
+    "c_light:SCL": "n33",
+    "c_light:SDA": "n34",
+    "c_light:VCC": "n25",
+    "c_start:1": "n9",
+    "c_start:2": "0",
+    "c_status:ANODE": "n35",
+    "c_status:CATHODE": "0",
+    "r_bus_scl:1": "n25",
+    "r_bus_scl:2": "n33",
+    "r_bus_sda:1": "n25",
+    "r_bus_sda:2": "n34",
+    "r_status:1": "n10",
+    "r_status:2": "n35"
+  }
+}

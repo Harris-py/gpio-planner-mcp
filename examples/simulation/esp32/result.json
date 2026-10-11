@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "status": "passed",
+  "exit_code": 0,
+  "source_hashes": {
+    "request.json": "8bf6057aa947869d42e15062cb186d72b0517c00716d3e1c2a8dd2de4656518b",
+    "plan.json": "ea784ad1ce1ac87514b119a71a6d42ba63a9fb47c997c93d966ddf5a28a72640",
+    "netlist.json": "db0c65f0b13fde16fca0921e50316ed544eeca62c216326cf440bb5bb0f40a1f",
+    "wiring.svg": "db0bdb5a92aec58784b6b3475ba1d47ceff385bb305e9105efffe13ad3f2b536",
+    "WIRING.md": "63eb5877492b0325de99d761292a37e6fa7330ce84434bb24ac149ebdee4c423",
+    "src/main.cpp": "ab5fb8cd7ca71094be502c1eae7af1716040a16cb84d10bdbe86cfb274fd771f",
+    "sketch/sketch.ino": "ab5fb8cd7ca71094be502c1eae7af1716040a16cb84d10bdbe86cfb274fd771f",
+    "platformio.ini": "2fa20496a06189a1c674e748c317525e082cf25abb9136440602d7ef14cc5e1d"
+  },
+  "circuit_sha256": "d65ef8f64e200d4353acd4379226a1df90b2bb4ac0375ddd762f29b29b7b9d57",
+  "backend": "ngspice",
+  "backend_version": "******\n** ngspice-41 : Circuit level simulation program\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html\n** Creation Date: Mar 25 2024   19:11:16\n******",
+  "scenario_sha256": "7fdaf9dd1d5ec4931fbbbc45cd6b41183911a7ea68ecbebbbc4ff7c1a0b5c8b7",
+  "scope": "electrical scenario; no firmware or digital protocol execution",
+  "samples": 32761,
+  "measurements": {
+    "rail_3.3_current": {
+      "unit": "A",
+      "minimum": 0.015231685290240764,
+      "maximum": 0.017085119355274923,
+      "time_weighted_mean": 0.016205717583856274,
+      "final": 0.01533000077579602
+    },
+    "rail_5.0_current": {
+      "unit": "A",
+      "minimum": -0.0,
+      "maximum": -0.0,
+      "time_weighted_mean": 0.0,
+      "final": -0.0
+    },
+    "status_gpio_voltage": {
+      "unit": "V",
+      "minimum": -6.733148305271601e-11,
+      "maximum": 3.256127527270356,
+      "time_weighted_mean": 1.6345776680255713,
+      "final": -7.451794094222059e-12
+    },
+    "status_led_voltage": {
+      "unit": "V",
+      "minimum": -1.8987478220865917e-09,
+      "maximum": 2.0627962690240316,
+      "time_weighted_mean": 1.039090238341908,
+      "final": -2.101405934570621e-10
+    },
+    "status_current": {
+      "unit": "A",
+      "minimum": -9.831548525718325e-05,
+      "maximum": 0.0017551185797769764,
+      "time_weighted_mean": 0.0008757168083583273,
+      "final": 2.9807176376888236e-13
+    },
+    "start_voltage": {
+      "unit": "V",
+      "minimum": 3.2999998515000075,
+      "maximum": 3.2999998515000075,
+      "time_weighted_mean": 3.299999851500007,
+      "final": 3.2999998515000075
+    },
+    "dial_voltage": {
+      "unit": "V",
+      "minimum": 1.6499958750094825,
+      "maximum": 1.6499958750094976,
+      "time_weighted_mean": 1.6499958750094876,
+      "final": 1.6499958750094874,
+      "ideal_adc_final": 2047
+    },
+    "climate_sda_voltage": {
+      "unit": "V",
+      "minimum": 3.299999968980001,
+      "maximum": 3.299999968980001,
+      "time_weighted_mean": 3.299999968980001,
+      "final": 3.299999968980001
+    },
+    "climate_scl_voltage": {
+      "unit": "V",
+      "minimum": 3.299999968980001,
+      "maximum": 3.299999968980001,
+      "time_weighted_mean": 3.299999968980001,
+      "final": 3.299999968980001
+    },
+    "climate_supply_voltage": {
+      "unit": "V",
+      "minimum": 3.3000000000000003,
+      "maximum": 3.3000000000000003,
+      "time_weighted_mean": 3.3000000000000003,
+      "final": 3.3000000000000003
+    },
+    "light_sda_voltage": {
+      "unit": "V",
+      "minimum": 3.299999968980001,
+      "maximum": 3.299999968980001,
+      "time_weighted_mean": 3.299999968980001,
+      "final": 3.299999968980001
+    },
+    "light_scl_voltage": {
+      "unit": "V",
+      "minimum": 3.299999968980001,
+      "maximum": 3.299999968980001,
+      "time_weighted_mean": 3.299999968980001,
+      "final": 3.299999968980001
+    },
+    "light_supply_voltage": {
+      "unit": "V",
+      "minimum": 3.3000000000000003,
+      "maximum": 3.3000000000000003,
+      "time_weighted_mean": 3.3000000000000003,
+      "final": 3.3000000000000003
+    }
+  },
+  "assumptions": [
+    "Electrical scenario only: compiled firmware and MCU instructions are not executed.",
+    "Ideal nominal supplies; GPIO drive resistance 25 ohm; ambient 27 C.",
+    "Rail currents include modeled external loads and GPIO output currents; MCU quiescent current, driver losses, regulator losses and unmodeled onboard parts are excluded.",
+    "Illustrative red LED Shockley model: IS=1e-20 A, N=2, RS=5 ohm, CJO=10 pF; not fitted to a part.",
+    "Button pull-up is nominal 30k Uno / 45k S3, switch 0.1 ohm on / 1e12 ohm off; no bounce.",
+    "Potentiometer is 10k linear with 0.001 ohm endpoint floor; ADC input 1 Gohm + 10 pF.",
+    "Sensor and OLED are constant power-supply current loads with idle released digital pins; no OneWire, I2C, temperature, display or firmware behavior is simulated.",
+    "ADC codes use ideal full-scale logic voltage and 10/12 bits; no calibration or attenuation model.",
+    "climate: 10 mA constant load at 3.3 V.",
+    "light: 5 mA constant load at 3.3 V."
+  ],
+  "report": "report.html",
+  "plot": "waveforms.svg",
+  "preview": "waveforms.png",
+  "csv": "traces.csv"
+}

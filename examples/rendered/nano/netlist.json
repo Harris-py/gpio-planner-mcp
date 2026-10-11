@@ -1,0 +1,176 @@
+{
+  "board": "nano-atmega328p-new-bootloader",
+  "connections": [
+    {
+      "color": "green",
+      "from": "board:3",
+      "to": "r_status:1"
+    },
+    {
+      "color": "green",
+      "from": "r_status:2",
+      "to": "c_status:ANODE"
+    },
+    {
+      "color": "black",
+      "from": "c_status:CATHODE",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:2",
+      "to": "c_start:1"
+    },
+    {
+      "color": "black",
+      "from": "c_start:2",
+      "to": "board:GND"
+    },
+    {
+      "color": "red",
+      "from": "board:5V",
+      "to": "c_dial:HIGH"
+    },
+    {
+      "color": "black",
+      "from": "c_dial:LOW",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:A6",
+      "to": "c_dial:WIPER"
+    },
+    {
+      "color": "red",
+      "from": "board:5V",
+      "to": "c_temperature:VDD"
+    },
+    {
+      "color": "black",
+      "from": "c_temperature:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:4",
+      "to": "c_temperature:DQ"
+    },
+    {
+      "color": "red",
+      "from": "board:5V",
+      "to": "r_temperature:1"
+    },
+    {
+      "color": "green",
+      "from": "r_temperature:2",
+      "to": "c_temperature:DQ"
+    }
+  ],
+  "format": "gpio-planner-wiring",
+  "parts": [
+    {
+      "id": "board",
+      "label": "Arduino classic Nano / ATmega328P / 5V 16MHz / new bootloader",
+      "pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "5V",
+        "3.3V",
+        "GND"
+      ],
+      "profile": "nano-atmega328p-new-bootloader",
+      "properties": {},
+      "type": "board"
+    },
+    {
+      "id": "c_status",
+      "label": "status",
+      "pins": [
+        "ANODE",
+        "CATHODE"
+      ],
+      "properties": {},
+      "type": "led"
+    },
+    {
+      "id": "r_status",
+      "label": "680 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 680
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "c_start",
+      "label": "start",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {},
+      "type": "button"
+    },
+    {
+      "id": "c_dial",
+      "label": "dial",
+      "pins": [
+        "HIGH",
+        "LOW",
+        "WIPER"
+      ],
+      "properties": {
+        "resistance_ohms": 10000
+      },
+      "type": "potentiometer"
+    },
+    {
+      "id": "c_temperature",
+      "label": "temperature",
+      "pins": [
+        "VDD",
+        "GND",
+        "DQ"
+      ],
+      "properties": {},
+      "type": "ds18b20"
+    },
+    {
+      "id": "r_temperature",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    }
+  ],
+  "schema_version": 1
+}

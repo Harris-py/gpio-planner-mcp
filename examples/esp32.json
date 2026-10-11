@@ -1,0 +1,29 @@
+{
+  "board": "esp32-devkitc-v4-wroom32e-n4",
+  "components": [
+    {
+      "id": "status",
+      "kind": "led",
+      "pwm": true
+    },
+    {
+      "id": "start",
+      "kind": "button"
+    },
+    {
+      "id": "dial",
+      "kind": "potentiometer",
+      "pins": {
+        "SIG": "VP"
+      }
+    },
+    {
+      "id": "climate",
+      "kind": "bme280-3v3-i2c"
+    },
+    {
+      "id": "light",
+      "kind": "bh1750-3v3-i2c"
+    }
+  ]
+}

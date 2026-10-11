@@ -1,0 +1,2048 @@
+{
+  "library_version": "1.0.0",
+  "entries": {
+    "led": {
+      "name": "Red indicator LED with external series resistor",
+      "roles": {
+        "A": "digital_out"
+      },
+      "vf_min_v": 0.0,
+      "gpio_limit_ma": 10,
+      "sources": [
+        "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf"
+      ],
+      "assumptions": [
+        "Red indicator LED; pessimistic current bound uses Vf=0 and 5% resistor/supply tolerance.",
+        "Every LED gets its own external resistor; not for strips or power LEDs."
+      ],
+      "interface": [
+        "GPIO"
+      ],
+      "category": "basic",
+      "id": "led",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenario"
+      }
+    },
+    "button": {
+      "name": "Normally open pushbutton to ground",
+      "roles": {
+        "SIG": "digital_in"
+      },
+      "sources": [
+        "https://docs.arduino.cc/tutorials/generic/digital-input-pullup/"
+      ],
+      "assumptions": [
+        "Internal pull-up; pressed reads LOW; polling, no debounce or ISR."
+      ],
+      "interface": [
+        "GPIO"
+      ],
+      "category": "basic",
+      "id": "button",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenario"
+      }
+    },
+    "potentiometer": {
+      "name": "10k ohm linear potentiometer",
+      "roles": {
+        "SIG": "adc"
+      },
+      "sources": [
+        "https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/"
+      ],
+      "assumptions": [
+        "10k, 5% tolerance, endpoints powered at board logic voltage.",
+        "No external analog voltage; rail-to-rail wiper output."
+      ],
+      "interface": [
+        "ADC"
+      ],
+      "category": "basic",
+      "id": "potentiometer",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenario"
+      }
+    },
+    "ds18b20": {
+      "name": "Analog Devices DS18B20, powered three-wire mode",
+      "roles": {
+        "DQ": "onewire"
+      },
+      "supply_range_v": [
+        3.0,
+        5.5
+      ],
+      "max_current_ma": 1.5,
+      "sources": [
+        "https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf"
+      ],
+      "assumptions": [
+        "External 4.7k pull-up to same logic rail; no parasite power.",
+        "One probe per pin in this MVP; firmware reads index 0."
+      ],
+      "interface": [
+        "OneWire"
+      ],
+      "category": "temperature",
+      "id": "ds18b20",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "ssd1306-3v3-i2c": {
+      "name": "Qualified 128x64 SSD1306 I2C module, 3.3V-only profile",
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "max_current_ma": 30,
+      "sources": [
+        "https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf"
+      ],
+      "assumptions": [
+        "Profile contract, not universal breakout specs: VCC and pull-ups 3.3V.",
+        "User must verify 30mA maximum and 128x64 geometry for actual module.",
+        "No onboard pull-ups; generator adds one pair of 4.7k bus pull-ups.",
+        "Reject Uno direct connection; level-shifting adapter is future work."
+      ],
+      "interface": [
+        "I2C"
+      ],
+      "category": "display",
+      "id": "ssd1306-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      },
+      "default_address": 60,
+      "addresses": [
+        60,
+        61
+      ]
+    },
+    "bme280-3v3-i2c": {
+      "name": "Bosch BME280 qualified 3.3V I2C module",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 118,
+      "addresses": [
+        118,
+        119
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "bme280",
+      "sources": [
+        "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "bme280-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "bmp280-3v3-i2c": {
+      "name": "Bosch BMP280 qualified 3.3V I2C module",
+      "category": "pressure",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 118,
+      "addresses": [
+        118,
+        119
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "bmp280",
+      "sources": [
+        "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "bmp280-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "aht20-3v3-i2c": {
+      "name": "Aosong AHT20 qualified 3.3V I2C module",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 56,
+      "addresses": [
+        56
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "aht20",
+      "sources": [
+        "https://github.com/adafruit/Adafruit_AHTX0"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "aht20-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "sht31-3v3-i2c": {
+      "name": "Sensirion SHT31 qualified 3.3V I2C module",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 68,
+      "addresses": [
+        68,
+        69
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "sht31",
+      "sources": [
+        "https://sensirion.com/products/catalog/SHT31-DIS-B"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "sht31-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "bh1750-3v3-i2c": {
+      "name": "ROHM BH1750FVI qualified 3.3V I2C module",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 35,
+      "addresses": [
+        35,
+        92
+      ],
+      "max_current_ma": 5,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "bh1750",
+      "sources": [
+        "https://github.com/claws/BH1750"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "bh1750-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "mpu6050-3v3-i2c": {
+      "name": "TDK InvenSense MPU-6050 qualified 3.3V I2C module",
+      "category": "motion",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 104,
+      "addresses": [
+        104,
+        105
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "mpu6050",
+      "sources": [
+        "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "mpu6050-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "lis3dh-3v3-i2c": {
+      "name": "ST LIS3DH qualified 3.3V I2C module",
+      "category": "motion",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 24,
+      "addresses": [
+        24,
+        25
+      ],
+      "max_current_ma": 5,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "lis3dh",
+      "sources": [
+        "https://www.st.com/en/mems-and-sensors/lis3dh.html"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "lis3dh-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "veml7700-3v3-i2c": {
+      "name": "Vishay VEML7700 qualified 3.3V I2C module",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 16,
+      "addresses": [
+        16
+      ],
+      "max_current_ma": 5,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "veml7700",
+      "sources": [
+        "https://www.vishay.com/en/product/84286/"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+      ],
+      "id": "veml7700-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "sht40-3v3-i2c": {
+      "name": "Sensirion SHT40 qualified 3.3V I2C module",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "roles": {
+        "SDA": "i2c_sda",
+        "SCL": "i2c_scl"
+      },
+      "supply_range_v": [
+        3.3,
+        3.3
+      ],
+      "default_address": 68,
+      "addresses": [
+        68
+      ],
+      "max_current_ma": 10,
+      "current_basis": "Conservative module contract; user must verify against actual breakout.",
+      "driver": "sht40",
+      "sources": [
+        "https://sensirion.com/products/catalog/SHT40"
+      ],
+      "assumptions": [
+        "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+        "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+        "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+        "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+        "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only.",
+        "SHT40 heater is disabled in generated firmware; heater operation requires a separate power review."
+      ],
+      "id": "sht40-3v3-i2c",
+      "supported": true,
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "idle load and pull-ups"
+      }
+    },
+    "sht45": {
+      "id": "sht45",
+      "name": "Sensirion SHT45",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SHT45"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "htu21d": {
+      "id": "htu21d",
+      "name": "TE Connectivity HTU21D",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.te.com/en/product-CAT-HSC0004.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "si7021": {
+      "id": "si7021",
+      "name": "Silicon Labs Si7021",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.silabs.com/documents/public/data-sheets/Si7021-A20.pdf"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "dht11": {
+      "id": "dht11",
+      "name": "Aosong DHT11",
+      "category": "environment",
+      "interface": [
+        "single-wire"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/DHT-sensor-library"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "dht22": {
+      "id": "dht22",
+      "name": "Aosong DHT22 / AM2302",
+      "category": "environment",
+      "interface": [
+        "single-wire"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/DHT-sensor-library"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "am2320": {
+      "id": "am2320",
+      "name": "Aosong AM2320",
+      "category": "environment",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_AM2320"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "bmp390": {
+      "id": "bmp390",
+      "name": "Bosch BMP390",
+      "category": "pressure",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/bmp390/"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "bmp180": {
+      "id": "bmp180",
+      "name": "Bosch BMP180",
+      "category": "pressure",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit-BMP085-Library"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "lps22hb": {
+      "id": "lps22hb",
+      "name": "ST LPS22HB",
+      "category": "pressure",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/mems-and-sensors/lps22hb.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "bme680": {
+      "id": "bme680",
+      "name": "Bosch BME680",
+      "category": "gas",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme680/"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "bme688": {
+      "id": "bme688",
+      "name": "Bosch BME688",
+      "category": "gas",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme688/"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "tsl2561": {
+      "id": "tsl2561",
+      "name": "ams OSRAM TSL2561",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_TSL2561"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "tsl2591": {
+      "id": "tsl2591",
+      "name": "ams OSRAM TSL2591",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_TSL2591_Library"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "veml6075": {
+      "id": "veml6075",
+      "name": "Vishay VEML6075 UV sensor",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.vishay.com/docs/48062/48062.pdf"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ],
+      "chip_electrical": {
+        "supply_range_v": [
+          1.8,
+          3.6
+        ],
+        "basis": "Manufacturer product brief; breakout and current profile still require review."
+      }
+    },
+    "apds9960": {
+      "id": "apds9960",
+      "name": "Broadcom APDS-9960 gesture sensor",
+      "category": "light",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_APDS9960"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "vcnl4040": {
+      "id": "vcnl4040",
+      "name": "Vishay VCNL4040 proximity sensor",
+      "category": "distance",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.vishay.com/docs/84274/vcnl4040.pdf"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "vl53l0x": {
+      "id": "vl53l0x",
+      "name": "ST VL53L0X ToF distance sensor",
+      "category": "distance",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "vl53l1x": {
+      "id": "vl53l1x",
+      "name": "ST VL53L1X ToF distance sensor",
+      "category": "distance",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "vl6180x": {
+      "id": "vl6180x",
+      "name": "ST VL6180X proximity/ambient sensor",
+      "category": "distance",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/imaging-and-photonics-solutions/vl6180x.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "adxl345": {
+      "id": "adxl345",
+      "name": "Analog Devices ADXL345",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/adxl345.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "lis3mdl": {
+      "id": "lis3mdl",
+      "name": "ST LIS3MDL magnetometer",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/mems-and-sensors/lis3mdl.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "lsm6dsox": {
+      "id": "lsm6dsox",
+      "name": "ST LSM6DSOX IMU",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.st.com/en/mems-and-sensors/lsm6dsox.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "icm20948": {
+      "id": "icm20948",
+      "name": "TDK InvenSense ICM-20948",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://invensense.tdk.com/products/motion-tracking/9-axis/icm-20948/"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "bno055": {
+      "id": "bno055",
+      "name": "Bosch BNO055 orientation sensor",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.bosch-sensortec.com/products/smart-sensor-systems/bno055/"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "max30102": {
+      "id": "max30102",
+      "name": "Analog Devices MAX30102 optical sensor",
+      "category": "optical",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/max30102.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "max31865": {
+      "id": "max31865",
+      "name": "Analog Devices MAX31865 RTD converter",
+      "category": "temperature",
+      "interface": [
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/max31865.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "max6675": {
+      "id": "max6675",
+      "name": "Analog Devices MAX6675 thermocouple converter",
+      "category": "temperature",
+      "interface": [
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/max6675.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "max31855": {
+      "id": "max31855",
+      "name": "Analog Devices MAX31855 thermocouple converter",
+      "category": "temperature",
+      "interface": [
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/max31855.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "tmp102": {
+      "id": "tmp102",
+      "name": "TI TMP102 temperature sensor",
+      "category": "temperature",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/TMP102"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "mcp9808": {
+      "id": "mcp9808",
+      "name": "Microchip MCP9808 temperature sensor",
+      "category": "temperature",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.microchip.com/en-us/product/MCP9808"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "lm35": {
+      "id": "lm35",
+      "name": "TI LM35 temperature sensor",
+      "category": "temperature",
+      "interface": [
+        "ADC"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/LM35"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "tmp36": {
+      "id": "tmp36",
+      "name": "Analog Devices TMP36 temperature sensor",
+      "category": "temperature",
+      "interface": [
+        "ADC"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/tmp36.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ads1115": {
+      "id": "ads1115",
+      "name": "TI ADS1115 ADC",
+      "category": "analog",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/ADS1115"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "pcf8591": {
+      "id": "pcf8591",
+      "name": "NXP PCF8591 ADC/DAC",
+      "category": "analog",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.nxp.com/products/PCF8591"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "nau7802": {
+      "id": "nau7802",
+      "name": "Nuvoton NAU7802 bridge ADC",
+      "category": "force",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/sparkfun/SparkFun_Qwiic_Scale_NAU7802_Arduino_Library"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ina219": {
+      "id": "ina219",
+      "name": "TI INA219 current/power monitor",
+      "category": "power",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/INA219"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ina260": {
+      "id": "ina260",
+      "name": "TI INA260 current/power monitor",
+      "category": "power",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/INA260"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ina226": {
+      "id": "ina226",
+      "name": "TI INA226 current/power monitor",
+      "category": "power",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.ti.com/product/INA226"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "mlx90614": {
+      "id": "mlx90614",
+      "name": "Melexis MLX90614 infrared thermometer",
+      "category": "temperature",
+      "interface": [
+        "SMBus"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.melexis.com/en/product/MLX90614/Digital-Plug-Play-Infrared-Thermometer-TO-Can"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "as5600": {
+      "id": "as5600",
+      "name": "ams OSRAM AS5600 magnetic angle sensor",
+      "category": "motion",
+      "interface": [
+        "I2C",
+        "ADC",
+        "PWM"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_AS5600"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "sgp30": {
+      "id": "sgp30",
+      "name": "Sensirion SGP30 gas sensor",
+      "category": "gas",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SGP30"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "sgp40": {
+      "id": "sgp40",
+      "name": "Sensirion SGP40 VOC sensor",
+      "category": "gas",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SGP40"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "scd30": {
+      "id": "scd30",
+      "name": "Sensirion SCD30 CO2 sensor",
+      "category": "gas",
+      "interface": [
+        "I2C",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SCD30"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "scd40": {
+      "id": "scd40",
+      "name": "Sensirion SCD40 CO2 sensor",
+      "category": "gas",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SCD40"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "scd41": {
+      "id": "scd41",
+      "name": "Sensirion SCD41 CO2 sensor",
+      "category": "gas",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SCD41"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "sps30": {
+      "id": "sps30",
+      "name": "Sensirion SPS30 particle sensor",
+      "category": "air-quality",
+      "interface": [
+        "I2C",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://sensirion.com/products/catalog/SPS30"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "pmsa003i": {
+      "id": "pmsa003i",
+      "name": "Plantower PMSA003I particle module",
+      "category": "air-quality",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_PM25AQI"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ccs811": {
+      "id": "ccs811",
+      "name": "ams OSRAM CCS811 gas sensor",
+      "category": "gas",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://github.com/adafruit/Adafruit_CCS811"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    },
+    "ens160": {
+      "id": "ens160",
+      "name": "ScioSense ENS160 air-quality sensor",
+      "category": "gas",
+      "interface": [
+        "I2C",
+        "SPI"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.sciosense.com/wp-content/uploads/2023/12/ENS160-Datasheet.pdf"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ],
+      "chip_electrical": {
+        "VDD_range_v": [
+          1.71,
+          1.98
+        ],
+        "VDDIO_range_v": [
+          1.71,
+          3.6
+        ],
+        "basis": "Manufacturer datasheet; not a qualified breakout profile."
+      }
+    },
+    "max17048": {
+      "id": "max17048",
+      "name": "Analog Devices MAX17048 battery gauge",
+      "category": "power",
+      "interface": [
+        "I2C"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "supply_range_v": null,
+      "max_current_ma": null,
+      "addresses": null,
+      "sources": [
+        "https://www.analog.com/en/products/max17048.html"
+      ],
+      "assumptions": [
+        "Reference entry identifies the device and primary documentation only.",
+        "Chip and breakout voltages, pull-ups, addresses and current limits must be reviewed for the exact hardware."
+      ],
+      "missing": [
+        "Qualified module electrical profile and terminal mapping",
+        "Pinned firmware driver integration",
+        "Electrical and compile regression checks"
+      ]
+    }
+  }
+}

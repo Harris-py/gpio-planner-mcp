@@ -1,0 +1,210 @@
+{
+  "assignments": {
+    "dial.SIG": "1",
+    "start.SIG": "21",
+    "status.A": "35",
+    "temperature.DQ": "36"
+  },
+  "assumptions": [
+    "Board powered by USB; all components share ground.",
+    "Power budgets are conservative MVP policies, not a complete electrical sign-off.",
+    "Review exact module, PCB revision, component profile assumptions and actual wiring.",
+    "Exact v1.1 N8 module with no PSRAM; GPIO35-37 do not use an octal PSRAM bus.",
+    "GPIO38 onboard RGB LED stays excluded; USB/JTAG reservations apply.",
+    "status: Red indicator LED; pessimistic current bound uses Vf=0 and 5% resistor/supply tolerance.",
+    "status: Every LED gets its own external resistor; not for strips or power LEDs.",
+    "start: Internal pull-up; pressed reads LOW; polling, no debounce or ISR.",
+    "dial: 10k, 5% tolerance, endpoints powered at board logic voltage.",
+    "dial: No external analog voltage; rail-to-rail wiper output.",
+    "temperature: External 4.7k pull-up to same logic rail; no parasite power.",
+    "temperature: One probe per pin in this MVP; firmware reads index 0."
+  ],
+  "board": "esp32-s3-devkitc-1-v1.1-n8",
+  "explanations": {
+    "dial.SIG": {
+      "candidates": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "excluded_pins": {
+        "0": "boot strapping pin (MVP conservative exclusion)",
+        "11": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "12": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "13": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "14": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "15": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "16": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "17": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "18": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "19": "preserve native USB",
+        "20": "preserve native USB",
+        "21": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "3": "boot strapping pin (MVP conservative exclusion)",
+        "35": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "36": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "37": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "38": "v1.1 onboard RGB LED",
+        "39": "preserve external JTAG",
+        "40": "preserve external JTAG",
+        "41": "preserve external JTAG",
+        "42": "preserve external JTAG",
+        "43": "USB UART/programming and serial monitor",
+        "44": "USB UART/programming and serial monitor",
+        "45": "boot strapping pin (MVP conservative exclusion)",
+        "46": "boot strapping pin (MVP conservative exclusion)",
+        "47": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)",
+        "48": "ADC1-only MVP policy (avoids ADC2 driver/Wi-Fi limitations)"
+      },
+      "fixed_by_user": false,
+      "pin": "1",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "adc"
+    },
+    "start.SIG": {
+      "candidates": [
+        "21",
+        "35",
+        "36",
+        "37",
+        "47",
+        "48",
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "excluded_pins": {
+        "0": "boot strapping pin (MVP conservative exclusion)",
+        "19": "preserve native USB",
+        "20": "preserve native USB",
+        "3": "boot strapping pin (MVP conservative exclusion)",
+        "38": "v1.1 onboard RGB LED",
+        "39": "preserve external JTAG",
+        "40": "preserve external JTAG",
+        "41": "preserve external JTAG",
+        "42": "preserve external JTAG",
+        "43": "USB UART/programming and serial monitor",
+        "44": "USB UART/programming and serial monitor",
+        "45": "boot strapping pin (MVP conservative exclusion)",
+        "46": "boot strapping pin (MVP conservative exclusion)"
+      },
+      "fixed_by_user": false,
+      "pin": "21",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "digital_in"
+    },
+    "status.A": {
+      "candidates": [
+        "35"
+      ],
+      "excluded_pins": {
+        "0": "boot strapping pin (MVP conservative exclusion)",
+        "19": "preserve native USB",
+        "20": "preserve native USB",
+        "3": "boot strapping pin (MVP conservative exclusion)",
+        "38": "v1.1 onboard RGB LED",
+        "39": "preserve external JTAG",
+        "40": "preserve external JTAG",
+        "41": "preserve external JTAG",
+        "42": "preserve external JTAG",
+        "43": "USB UART/programming and serial monitor",
+        "44": "USB UART/programming and serial monitor",
+        "45": "boot strapping pin (MVP conservative exclusion)",
+        "46": "boot strapping pin (MVP conservative exclusion)"
+      },
+      "fixed_by_user": true,
+      "pin": "35",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "pwm"
+    },
+    "temperature.DQ": {
+      "candidates": [
+        "21",
+        "35",
+        "36",
+        "37",
+        "47",
+        "48",
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "excluded_pins": {
+        "0": "boot strapping pin (MVP conservative exclusion)",
+        "19": "preserve native USB",
+        "20": "preserve native USB",
+        "3": "boot strapping pin (MVP conservative exclusion)",
+        "38": "v1.1 onboard RGB LED",
+        "39": "preserve external JTAG",
+        "40": "preserve external JTAG",
+        "41": "preserve external JTAG",
+        "42": "preserve external JTAG",
+        "43": "USB UART/programming and serial monitor",
+        "44": "USB UART/programming and serial monitor",
+        "45": "boot strapping pin (MVP conservative exclusion)",
+        "46": "boot strapping pin (MVP conservative exclusion)"
+      },
+      "fixed_by_user": false,
+      "pin": "36",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "onewire"
+    }
+  },
+  "ok": true,
+  "pwm_channels": {
+    "status": 0
+  },
+  "solver": {
+    "algorithm": "MRV backtracking with forward checking",
+    "nodes_visited": 5,
+    "objective": "first feasible, deterministic"
+  },
+  "supplies_v": {
+    "dial": 3.3,
+    "start": 3.3,
+    "status": 3.3,
+    "temperature": 3.3
+  },
+  "validation": {
+    "errors": [],
+    "gpio_load_ma": 5.364,
+    "ok": true,
+    "rail_loads_ma": {
+      "3.3": 8.305
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "library_version": "1.0.0",
+  "counts": {
+    "boards": 27,
+    "supported_boards": 6,
+    "components": 64,
+    "supported_components": 14
+  },
+  "reference_policy": "Reference entries cannot generate wiring, firmware or simulation.",
+  "source": "Reviewed built-in profiles and packaged reference metadata; no runtime web ingestion."
+}

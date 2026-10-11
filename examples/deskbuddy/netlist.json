@@ -1,0 +1,223 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8r8",
+  "connections": [
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_face:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_face:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_face:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_face:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_climate:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_climate:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_climate:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_climate:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_light:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_light:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_light:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_light:SCL"
+    },
+    {
+      "color": "green",
+      "from": "board:21",
+      "to": "c_pet:1"
+    },
+    {
+      "color": "black",
+      "from": "c_pet:2",
+      "to": "board:GND"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_sda:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_sda:2",
+      "to": "board:8"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_scl:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_scl:2",
+      "to": "board:9"
+    }
+  ],
+  "format": "gpio-planner-wiring",
+  "parts": [
+    {
+      "id": "board",
+      "label": "Espressif ESP32-S3-DevKitC-1 v1.1 / ESP32-S3-WROOM-1-N8R8",
+      "pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "3V3",
+        "5V",
+        "GND"
+      ],
+      "profile": "esp32-s3-devkitc-1-v1.1-n8r8",
+      "properties": {},
+      "type": "board"
+    },
+    {
+      "id": "c_face",
+      "label": "face",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 60
+      },
+      "type": "ssd1306-3v3-i2c"
+    },
+    {
+      "id": "c_climate",
+      "label": "climate",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 118
+      },
+      "type": "bme280-3v3-i2c"
+    },
+    {
+      "id": "c_light",
+      "label": "light",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 35
+      },
+      "type": "bh1750-3v3-i2c"
+    },
+    {
+      "id": "c_pet",
+      "label": "pet",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {},
+      "type": "button"
+    },
+    {
+      "id": "r_bus_sda",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "r_bus_scl",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    }
+  ],
+  "schema_version": 1
+}

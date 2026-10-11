@@ -1,0 +1,21 @@
+{
+  "buttons": {
+    "pet": [
+      {
+        "pressed": false,
+        "time_ms": 0.0
+      },
+      {
+        "pressed": true,
+        "time_ms": 100.0
+      },
+      {
+        "pressed": false,
+        "time_ms": 300.0
+      }
+    ]
+  },
+  "duration_ms": 500.0,
+  "leds": {},
+  "potentiometers": {}
+}

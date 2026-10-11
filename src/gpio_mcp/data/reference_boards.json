@@ -1,0 +1,695 @@
+[
+  {
+    "id": "uno-r4-minima",
+    "name": "Arduino Uno R4 Minima",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/uno-r4-minima"
+    ],
+    "notes": [
+      "RA4M1; not pin-electrically interchangeable with AVR Uno."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "uno-r4-wifi",
+    "name": "Arduino Uno R4 WiFi",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/uno-r4-wifi"
+    ],
+    "notes": [
+      "RA4M1 application MCU and onboard ESP32-S3 are different devices."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-atmega328p-old-bootloader",
+    "name": "Arduino classic Nano ATmega328P old bootloader",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano"
+    ],
+    "notes": [
+      "Different upload configuration from the supported new-bootloader Nano."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-every",
+    "name": "Arduino Nano Every",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano-every"
+    ],
+    "notes": [
+      "ATmega4809 peripheral mapping differs from classic Nano."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-33-iot",
+    "name": "Arduino Nano 33 IoT",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano-33-iot"
+    ],
+    "notes": [
+      "3.3V SAMD21; reviewed routing and core integration required."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-33-ble-rev2",
+    "name": "Arduino Nano 33 BLE Rev2",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano-33-ble-rev2"
+    ],
+    "notes": [
+      "nRF52840; board revision and built-in sensors matter."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-rp2040-connect",
+    "name": "Arduino Nano RP2040 Connect",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano-rp2040-connect"
+    ],
+    "notes": [
+      "RP2040 plus onboard wireless module and sensors."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "nano-esp32",
+    "name": "Arduino Nano ESP32",
+    "family": "esp32",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/nano-esp32"
+    ],
+    "notes": [
+      "Board pin numbering can differ from raw ESP32-S3 GPIO numbering."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "leonardo",
+    "name": "Arduino Leonardo",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/leonardo"
+    ],
+    "notes": [
+      "ATmega32U4 native USB; I2C differs from Uno."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "micro",
+    "name": "Arduino Micro",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/micro"
+    ],
+    "notes": [
+      "ATmega32U4 native USB; exact exposed pins need integration."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "mkr-zero",
+    "name": "Arduino MKR Zero",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/mkr-zero"
+    ],
+    "notes": [
+      "SAMD21; 3.3V logic and SD pin reservations need review."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "due",
+    "name": "Arduino Due",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/due"
+    ],
+    "notes": [
+      "SAM3X; 3.3V GPIO and dual USB roles."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "zero",
+    "name": "Arduino Zero",
+    "family": "arduino",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.arduino.cc/hardware/zero"
+    ],
+    "notes": [
+      "SAMD21; native USB and debug reservations."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "esp32-devkitc-v4-wroom32e",
+    "name": "Espressif ESP32-DevKitC V4 / WROOM-32E",
+    "family": "esp32",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html"
+    ],
+    "notes": [
+      "Exact module flash variant, memory pins and ADC/WiFi restrictions need a profile."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "esp32-c3-devkitm-1",
+    "name": "Espressif ESP32-C3-DevKitM-1",
+    "family": "esp32",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html"
+    ],
+    "notes": [
+      "C3 GPIO and boot pins are not S3 mappings."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "esp32-c6-devkitc-1",
+    "name": "Espressif ESP32-C6-DevKitC-1",
+    "family": "esp32",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html"
+    ],
+    "notes": [
+      "Exact flash/module revision and supported core need integration."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "esp32-s2-saola-1",
+    "name": "Espressif ESP32-S2-Saola-1",
+    "family": "esp32",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s2/esp32-s2-saola-1/index.html"
+    ],
+    "notes": [
+      "S2 module memory variant and native USB restrictions need review."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "pico",
+    "name": "Raspberry Pi Pico",
+    "family": "rp2040",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+    ],
+    "notes": [
+      "RP2040; board numbering and Arduino core selection need integration."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "pico-w",
+    "name": "Raspberry Pi Pico W",
+    "family": "rp2040",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+    ],
+    "notes": [
+      "Wireless board pin reservations differ from Pico."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "pico-2",
+    "name": "Raspberry Pi Pico 2",
+    "family": "rp2350",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+    ],
+    "notes": [
+      "RP2350 profile and core integration needed."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  },
+  {
+    "id": "pico-2-w",
+    "name": "Raspberry Pi Pico 2 W",
+    "family": "rp2350",
+    "category": "microcontroller",
+    "interface": [
+      "GPIO",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "supported": false,
+    "support": {
+      "lookup": true,
+      "planning": false,
+      "firmware": false,
+      "simulation": false
+    },
+    "logic_v": null,
+    "pins": null,
+    "sources": [
+      "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+    ],
+    "notes": [
+      "RP2350 wireless board variant needs a separate profile."
+    ],
+    "missing": [
+      "Reviewed exposed pin capabilities and aliases",
+      "Reservations and rail policy",
+      "Pinned core/build configuration",
+      "Compile and simulation regression checks"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "status": "passed",
+  "exit_code": 0,
+  "source_hashes": {
+    "request.json": "3da0f193fe40bf211f7457f09d94e8c50bf49c9bca4692d0f02e5aba5116b134",
+    "plan.json": "0bb7d4194ccf1a6c7acb8545f083a42023b2fd6076eb7c85aae239b8b76ba616",
+    "netlist.json": "2cd99d7148fe83ae4422ddca8d15258e7fb9d21d8897294b15891b27d6039b0e",
+    "wiring.svg": "eddcb980d3d3f3f814e6cc04d7974821d696f21a11b04fe4c60cc7d293b6182b",
+    "WIRING.md": "aaed898d3bbc8de822c0ae1a15e7c74ae3f5d6d9b05c2a447e4b533297011b28",
+    "src/main.cpp": "52182ab79505654241a498b0e1bf17477f5ced1d7550fc0bea8e9963385a0f7f",
+    "sketch/sketch.ino": "52182ab79505654241a498b0e1bf17477f5ced1d7550fc0bea8e9963385a0f7f",
+    "platformio.ini": "78ac41259041844aadee2d7acfd25378f4aa3e8fb1d633048915809d182f1c7e"
+  },
+  "circuit_sha256": "007a22ad9f3cbfeaf6dd6789f9347c99446835e26461e0f92c796c1677d7c390",
+  "backend": "ngspice",
+  "backend_version": "******\n** ngspice-41 : Circuit level simulation program\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html\n** Creation Date: Mar 25 2024   19:11:16\n******",
+  "scenario_sha256": "67037d690af7b97659c499dde2b4e144007ef25318987d205a4f8cdbafc4e4f0",
+  "scope": "electrical scenario; no firmware or digital protocol execution",
+  "samples": 2377,
+  "measurements": {
+    "rail_3.3_current": {
+      "unit": "A",
+      "minimum": -0.0,
+      "maximum": -0.0,
+      "time_weighted_mean": 0.0,
+      "final": -0.0
+    },
+    "rail_5.0_current": {
+      "unit": "A",
+      "minimum": 0.0018454628669122754,
+      "maximum": 0.006254411916458943,
+      "time_weighted_mean": 0.004105935384384739,
+      "final": 0.0020000011601705465
+    },
+    "status_gpio_voltage": {
+      "unit": "V",
+      "minimum": -5.562430140612708e-11,
+      "maximum": 4.897808471448689,
+      "time_weighted_mean": 2.448914141659904,
+      "final": -4.341301884773789e-12
+    },
+    "status_led_voltage": {
+      "unit": "V",
+      "minimum": -1.5686052996527839e-09,
+      "maximum": 2.118198894853052,
+      "time_weighted_mean": 1.0593787948096494,
+      "final": -1.2242471315062088e-10
+    },
+    "status_current": {
+      "unit": "A",
+      "minimum": -0.00014605687839594483,
+      "maximum": 0.00408774270035156,
+      "time_weighted_mean": 0.002043434333603323,
+      "final": 1.7365207539095157e-13
+    },
+    "start_voltage": {
+      "unit": "V",
+      "minimum": 1.6666611111296298e-05,
+      "maximum": 4.9999998500000045,
+      "time_weighted_mean": 3.1250179296676226,
+      "final": 4.9999998500000045
+    },
+    "dial_voltage": {
+      "unit": "V",
+      "minimum": 0.9999987000013384,
+      "maximum": 4.000002417141836,
+      "time_weighted_mean": 2.4999758824268006,
+      "final": 2.4999937500143745,
+      "ideal_adc_final": 511
+    },
+    "temperature_dq_voltage": {
+      "unit": "V",
+      "minimum": 4.9999999765,
+      "maximum": 4.9999999765,
+      "time_weighted_mean": 4.9999999765,
+      "final": 4.9999999765
+    },
+    "temperature_supply_voltage": {
+      "unit": "V",
+      "minimum": 5.0,
+      "maximum": 5.0,
+      "time_weighted_mean": 5.0,
+      "final": 5.0
+    }
+  },
+  "assumptions": [
+    "Electrical scenario only: compiled firmware and MCU instructions are not executed.",
+    "Ideal nominal supplies; GPIO drive resistance 25 ohm; ambient 27 C.",
+    "Rail currents include modeled external loads and GPIO output currents; MCU quiescent current, driver losses, regulator losses and unmodeled onboard parts are excluded.",
+    "Illustrative red LED Shockley model: IS=1e-20 A, N=2, RS=5 ohm, CJO=10 pF; not fitted to a part.",
+    "Button pull-up is nominal 30k Uno / 45k S3, switch 0.1 ohm on / 1e12 ohm off; no bounce.",
+    "Potentiometer is 10k linear with 0.001 ohm endpoint floor; ADC input 1 Gohm + 10 pF.",
+    "Sensor and OLED are constant power-supply current loads with idle released digital pins; no OneWire, I2C, temperature, display or firmware behavior is simulated.",
+    "ADC codes use ideal full-scale logic voltage and 10/12 bits; no calibration or attenuation model.",
+    "temperature: 1.5 mA constant load at 5 V."
+  ],
+  "report": "report.html",
+  "plot": "waveforms.svg",
+  "preview": "waveforms.png",
+  "csv": "traces.csv"
+}

@@ -1,0 +1,25 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8",
+  "components": [
+    {
+      "id": "status",
+      "kind": "led",
+      "pwm": true,
+      "pins": {
+        "A": "35"
+      }
+    },
+    {
+      "id": "start",
+      "kind": "button"
+    },
+    {
+      "id": "dial",
+      "kind": "potentiometer"
+    },
+    {
+      "id": "temperature",
+      "kind": "ds18b20"
+    }
+  ]
+}

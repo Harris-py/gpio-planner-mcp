@@ -1,0 +1,306 @@
+[
+  {
+    "id": "bme280-3v3-i2c",
+    "name": "Bosch BME280 qualified 3.3V I2C module",
+    "category": "environment",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 118,
+    "addresses": [
+      118,
+      119
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "bme280",
+    "sources": [
+      "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "bmp280-3v3-i2c",
+    "name": "Bosch BMP280 qualified 3.3V I2C module",
+    "category": "pressure",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 118,
+    "addresses": [
+      118,
+      119
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "bmp280",
+    "sources": [
+      "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "aht20-3v3-i2c",
+    "name": "Aosong AHT20 qualified 3.3V I2C module",
+    "category": "environment",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 56,
+    "addresses": [
+      56
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "aht20",
+    "sources": [
+      "https://github.com/adafruit/Adafruit_AHTX0"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "sht31-3v3-i2c",
+    "name": "Sensirion SHT31 qualified 3.3V I2C module",
+    "category": "environment",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 68,
+    "addresses": [
+      68,
+      69
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "sht31",
+    "sources": [
+      "https://sensirion.com/products/catalog/SHT31-DIS-B"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "bh1750-3v3-i2c",
+    "name": "ROHM BH1750FVI qualified 3.3V I2C module",
+    "category": "light",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 35,
+    "addresses": [
+      35,
+      92
+    ],
+    "max_current_ma": 5,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "bh1750",
+    "sources": [
+      "https://github.com/claws/BH1750"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "mpu6050-3v3-i2c",
+    "name": "TDK InvenSense MPU-6050 qualified 3.3V I2C module",
+    "category": "motion",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 104,
+    "addresses": [
+      104,
+      105
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "mpu6050",
+    "sources": [
+      "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "lis3dh-3v3-i2c",
+    "name": "ST LIS3DH qualified 3.3V I2C module",
+    "category": "motion",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 24,
+    "addresses": [
+      24,
+      25
+    ],
+    "max_current_ma": 5,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "lis3dh",
+    "sources": [
+      "https://www.st.com/en/mems-and-sensors/lis3dh.html"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "veml7700-3v3-i2c",
+    "name": "Vishay VEML7700 qualified 3.3V I2C module",
+    "category": "light",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 16,
+    "addresses": [
+      16
+    ],
+    "max_current_ma": 5,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "veml7700",
+    "sources": [
+      "https://www.vishay.com/en/product/84286/"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "5mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only."
+    ]
+  },
+  {
+    "id": "sht40-3v3-i2c",
+    "name": "Sensirion SHT40 qualified 3.3V I2C module",
+    "category": "environment",
+    "interface": [
+      "I2C"
+    ],
+    "roles": {
+      "SDA": "i2c_sda",
+      "SCL": "i2c_scl"
+    },
+    "supply_range_v": [
+      3.3,
+      3.3
+    ],
+    "default_address": 68,
+    "addresses": [
+      68
+    ],
+    "max_current_ma": 10,
+    "current_basis": "Conservative module contract; user must verify against actual breakout.",
+    "driver": "sht40",
+    "sources": [
+      "https://sensirion.com/products/catalog/SHT40"
+    ],
+    "assumptions": [
+      "Qualified 3.3V module profile, not a universal bare-chip or breakout specification.",
+      "VCC and logic at 3.3V; I2C mode and address straps configured; unused IRQ pins are not connected.",
+      "No onboard I2C pull-ups: generator adds one shared 4.7k pair. Verify actual module before wiring.",
+      "10mA reserved module current is a policy assumption, not a characterized device maximum.",
+      "Sensor readings use a pinned Arduino driver; simulation covers nominal idle power and pull-ups only.",
+      "SHT40 heater is disabled in generated firmware; heater operation requires a separate power review."
+    ]
+  }
+]

@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1660" viewBox="0 0 1000 1660">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#17283e">
+<text x="35" y="40" font-size="24" font-weight="bold">GPIO Planner Â· Wiring connections</text>
+<text x="35" y="68" font-size="14">esp32-s3-devkitc-1-v1.1-n8r8</text>
+<text x="35" y="92" font-size="12">Each row is one physical wire. Review WIRING.md and component assumptions.</text>
+<rect x="30" y="110" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="130" font-size="14">board:3V3</text>
+<path d="M330 125H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="125" r="4" fill="#d53a42"/>
+<circle cx="660" cy="125" r="4" fill="#d53a42"/>
+<text x="680" y="130" font-size="14">c_climate:VCC</text>
+<rect x="30" y="148" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="168" font-size="14">c_climate:GND</text>
+<path d="M330 163H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="163" r="4" fill="#293444"/>
+<circle cx="660" cy="163" r="4" fill="#293444"/>
+<text x="680" y="168" font-size="14">board:GND</text>
+<rect x="30" y="186" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="206" font-size="14">board:8</text>
+<path d="M330 201H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="201" r="4" fill="#228765"/>
+<circle cx="660" cy="201" r="4" fill="#228765"/>
+<text x="680" y="206" font-size="14">c_climate:SDA</text>
+<rect x="30" y="224" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="244" font-size="14">board:9</text>
+<path d="M330 239H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="239" r="4" fill="#228765"/>
+<circle cx="660" cy="239" r="4" fill="#228765"/>
+<text x="680" y="244" font-size="14">c_climate:SCL</text>
+<rect x="30" y="262" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="282" font-size="14">board:3V3</text>
+<path d="M330 277H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="277" r="4" fill="#d53a42"/>
+<circle cx="660" cy="277" r="4" fill="#d53a42"/>
+<text x="680" y="282" font-size="14">c_pressure:VCC</text>
+<rect x="30" y="300" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="320" font-size="14">c_pressure:GND</text>
+<path d="M330 315H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="315" r="4" fill="#293444"/>
+<circle cx="660" cy="315" r="4" fill="#293444"/>
+<text x="680" y="320" font-size="14">board:GND</text>
+<rect x="30" y="338" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="358" font-size="14">board:8</text>
+<path d="M330 353H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="353" r="4" fill="#228765"/>
+<circle cx="660" cy="353" r="4" fill="#228765"/>
+<text x="680" y="358" font-size="14">c_pressure:SDA</text>
+<rect x="30" y="376" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="396" font-size="14">board:9</text>
+<path d="M330 391H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="391" r="4" fill="#228765"/>
+<circle cx="660" cy="391" r="4" fill="#228765"/>
+<text x="680" y="396" font-size="14">c_pressure:SCL</text>
+<rect x="30" y="414" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="434" font-size="14">board:3V3</text>
+<path d="M330 429H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="429" r="4" fill="#d53a42"/>
+<circle cx="660" cy="429" r="4" fill="#d53a42"/>
+<text x="680" y="434" font-size="14">c_humidity:VCC</text>
+<rect x="30" y="452" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="472" font-size="14">c_humidity:GND</text>
+<path d="M330 467H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="467" r="4" fill="#293444"/>
+<circle cx="660" cy="467" r="4" fill="#293444"/>
+<text x="680" y="472" font-size="14">board:GND</text>
+<rect x="30" y="490" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="510" font-size="14">board:8</text>
+<path d="M330 505H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="505" r="4" fill="#228765"/>
+<circle cx="660" cy="505" r="4" fill="#228765"/>
+<text x="680" y="510" font-size="14">c_humidity:SDA</text>
+<rect x="30" y="528" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="548" font-size="14">board:9</text>
+<path d="M330 543H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="543" r="4" fill="#228765"/>
+<circle cx="660" cy="543" r="4" fill="#228765"/>
+<text x="680" y="548" font-size="14">c_humidity:SCL</text>
+<rect x="30" y="566" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="586" font-size="14">board:3V3</text>
+<path d="M330 581H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="581" r="4" fill="#d53a42"/>
+<circle cx="660" cy="581" r="4" fill="#d53a42"/>
+<text x="680" y="586" font-size="14">c_precision:VCC</text>
+<rect x="30" y="604" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="624" font-size="14">c_precision:GND</text>
+<path d="M330 619H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="619" r="4" fill="#293444"/>
+<circle cx="660" cy="619" r="4" fill="#293444"/>
+<text x="680" y="624" font-size="14">board:GND</text>
+<rect x="30" y="642" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="662" font-size="14">board:8</text>
+<path d="M330 657H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="657" r="4" fill="#228765"/>
+<circle cx="660" cy="657" r="4" fill="#228765"/>
+<text x="680" y="662" font-size="14">c_precision:SDA</text>
+<rect x="30" y="680" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="700" font-size="14">board:9</text>
+<path d="M330 695H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="695" r="4" fill="#228765"/>
+<circle cx="660" cy="695" r="4" fill="#228765"/>
+<text x="680" y="700" font-size="14">c_precision:SCL</text>
+<rect x="30" y="718" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="738" font-size="14">board:3V3</text>
+<path d="M330 733H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="733" r="4" fill="#d53a42"/>
+<circle cx="660" cy="733" r="4" fill="#d53a42"/>
+<text x="680" y="738" font-size="14">c_light:VCC</text>
+<rect x="30" y="756" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="776" font-size="14">c_light:GND</text>
+<path d="M330 771H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="771" r="4" fill="#293444"/>
+<circle cx="660" cy="771" r="4" fill="#293444"/>
+<text x="680" y="776" font-size="14">board:GND</text>
+<rect x="30" y="794" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="814" font-size="14">board:8</text>
+<path d="M330 809H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="809" r="4" fill="#228765"/>
+<circle cx="660" cy="809" r="4" fill="#228765"/>
+<text x="680" y="814" font-size="14">c_light:SDA</text>
+<rect x="30" y="832" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="852" font-size="14">board:9</text>
+<path d="M330 847H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="847" r="4" fill="#228765"/>
+<circle cx="660" cy="847" r="4" fill="#228765"/>
+<text x="680" y="852" font-size="14">c_light:SCL</text>
+<rect x="30" y="870" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="890" font-size="14">board:3V3</text>
+<path d="M330 885H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="885" r="4" fill="#d53a42"/>
+<circle cx="660" cy="885" r="4" fill="#d53a42"/>
+<text x="680" y="890" font-size="14">c_imu:VCC</text>
+<rect x="30" y="908" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="928" font-size="14">c_imu:GND</text>
+<path d="M330 923H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="923" r="4" fill="#293444"/>
+<circle cx="660" cy="923" r="4" fill="#293444"/>
+<text x="680" y="928" font-size="14">board:GND</text>
+<rect x="30" y="946" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="966" font-size="14">board:8</text>
+<path d="M330 961H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="961" r="4" fill="#228765"/>
+<circle cx="660" cy="961" r="4" fill="#228765"/>
+<text x="680" y="966" font-size="14">c_imu:SDA</text>
+<rect x="30" y="984" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1004" font-size="14">board:9</text>
+<path d="M330 999H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="999" r="4" fill="#228765"/>
+<circle cx="660" cy="999" r="4" fill="#228765"/>
+<text x="680" y="1004" font-size="14">c_imu:SCL</text>
+<rect x="30" y="1022" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1042" font-size="14">board:3V3</text>
+<path d="M330 1037H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="1037" r="4" fill="#d53a42"/>
+<circle cx="660" cy="1037" r="4" fill="#d53a42"/>
+<text x="680" y="1042" font-size="14">c_accel:VCC</text>
+<rect x="30" y="1060" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1080" font-size="14">c_accel:GND</text>
+<path d="M330 1075H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="1075" r="4" fill="#293444"/>
+<circle cx="660" cy="1075" r="4" fill="#293444"/>
+<text x="680" y="1080" font-size="14">board:GND</text>
+<rect x="30" y="1098" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1118" font-size="14">board:8</text>
+<path d="M330 1113H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1113" r="4" fill="#228765"/>
+<circle cx="660" cy="1113" r="4" fill="#228765"/>
+<text x="680" y="1118" font-size="14">c_accel:SDA</text>
+<rect x="30" y="1136" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1156" font-size="14">board:9</text>
+<path d="M330 1151H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1151" r="4" fill="#228765"/>
+<circle cx="660" cy="1151" r="4" fill="#228765"/>
+<text x="680" y="1156" font-size="14">c_accel:SCL</text>
+<rect x="30" y="1174" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1194" font-size="14">board:3V3</text>
+<path d="M330 1189H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="1189" r="4" fill="#d53a42"/>
+<circle cx="660" cy="1189" r="4" fill="#d53a42"/>
+<text x="680" y="1194" font-size="14">c_ambient:VCC</text>
+<rect x="30" y="1212" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1232" font-size="14">c_ambient:GND</text>
+<path d="M330 1227H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="1227" r="4" fill="#293444"/>
+<circle cx="660" cy="1227" r="4" fill="#293444"/>
+<text x="680" y="1232" font-size="14">board:GND</text>
+<rect x="30" y="1250" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1270" font-size="14">board:8</text>
+<path d="M330 1265H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1265" r="4" fill="#228765"/>
+<circle cx="660" cy="1265" r="4" fill="#228765"/>
+<text x="680" y="1270" font-size="14">c_ambient:SDA</text>
+<rect x="30" y="1288" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1308" font-size="14">board:9</text>
+<path d="M330 1303H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1303" r="4" fill="#228765"/>
+<circle cx="660" cy="1303" r="4" fill="#228765"/>
+<text x="680" y="1308" font-size="14">c_ambient:SCL</text>
+<rect x="30" y="1326" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1346" font-size="14">board:3V3</text>
+<path d="M330 1341H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="1341" r="4" fill="#d53a42"/>
+<circle cx="660" cy="1341" r="4" fill="#d53a42"/>
+<text x="680" y="1346" font-size="14">c_humidity2:VCC</text>
+<rect x="30" y="1364" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1384" font-size="14">c_humidity2:GND</text>
+<path d="M330 1379H660" stroke="#293444" stroke-width="3"/>
+<circle cx="330" cy="1379" r="4" fill="#293444"/>
+<circle cx="660" cy="1379" r="4" fill="#293444"/>
+<text x="680" y="1384" font-size="14">board:GND</text>
+<rect x="30" y="1402" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1422" font-size="14">board:8</text>
+<path d="M330 1417H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1417" r="4" fill="#228765"/>
+<circle cx="660" cy="1417" r="4" fill="#228765"/>
+<text x="680" y="1422" font-size="14">c_humidity2:SDA</text>
+<rect x="30" y="1440" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1460" font-size="14">board:9</text>
+<path d="M330 1455H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1455" r="4" fill="#228765"/>
+<circle cx="660" cy="1455" r="4" fill="#228765"/>
+<text x="680" y="1460" font-size="14">c_humidity2:SCL</text>
+<rect x="30" y="1478" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1498" font-size="14">board:3V3</text>
+<path d="M330 1493H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="1493" r="4" fill="#d53a42"/>
+<circle cx="660" cy="1493" r="4" fill="#d53a42"/>
+<text x="680" y="1498" font-size="14">r_bus_sda:1</text>
+<rect x="30" y="1516" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1536" font-size="14">r_bus_sda:2</text>
+<path d="M330 1531H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1531" r="4" fill="#228765"/>
+<circle cx="660" cy="1531" r="4" fill="#228765"/>
+<text x="680" y="1536" font-size="14">board:8</text>
+<rect x="30" y="1554" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1574" font-size="14">board:3V3</text>
+<path d="M330 1569H660" stroke="#d53a42" stroke-width="3"/>
+<circle cx="330" cy="1569" r="4" fill="#d53a42"/>
+<circle cx="660" cy="1569" r="4" fill="#d53a42"/>
+<text x="680" y="1574" font-size="14">r_bus_scl:1</text>
+<rect x="30" y="1592" width="940" height="32" rx="6" fill="white"/>
+<text x="45" y="1612" font-size="14">r_bus_scl:2</text>
+<path d="M330 1607H660" stroke="#228765" stroke-width="3"/>
+<circle cx="330" cy="1607" r="4" fill="#228765"/>
+<circle cx="660" cy="1607" r="4" fill="#228765"/>
+<text x="680" y="1612" font-size="14">board:9</text>
+</g></svg>

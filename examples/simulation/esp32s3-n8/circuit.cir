@@ -1,0 +1,41 @@
+GPIO Planner electrical scenario
+.temp 27
+.options reltol=1e-5 abstol=1e-12
+.model red_led D(IS=1e-20 N=2 RS=5 CJO=10p)
+.model button_sw SW(Ron=0.1 Roff=1e12 Vt=0.5 Vh=0)
+Vrail_3_3 n21 0 3.3
+Vrail_5_0 n33 0 5
+Rr_status n17 n38 680
+Rr_temperature n21 n39 4700
+Vdrive_status drv_status 0 PULSE(0 3.3 0 1e-06 1e-06 0.001999 0.004)
+Rdrive_status drv_status n17 25
+Bbudget_status n21 0 I=-I(Vdrive_status)
+Dstatus n38 0 red_led
+Rpull_start n21 n15 45000
+Vcontrol_start control_start 0 PWL(0 0 0.01 0 0.010001 1 0.025 1 0.025001 0 0.04 0)
+Sstart n15 0 control_start 0 button_sw
+Vposition_dial pos_dial 0 PWL(0 0.2 0.015 0.2 0.015001 0.8 0.03 0.8 0.030001 0.5 0.04 0.5)
+Bhi_dial n21 n2 I=V(n21,n2)/(10000*(1-V(pos_dial))+0.001)
+Blo_dial n2 0 I=V(n2,0)/(10000*V(pos_dial)+0.001)
+Radc_dial n2 0 1e9
+Cadc_dial n2 0 10p
+Iload_temperature n21 0 0.0015
+Rleak_temperature_DQ n39 0 1e12
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=17
+tran 4e-05 0.04 0 4e-05
+let trace_0 = -i(vrail_3_3)
+let trace_1 = -i(vrail_5_0)
+let trace_2 = v(n17)
+let trace_3 = v(n38)
+let trace_4 = -i(vdrive_status)
+let trace_5 = v(n15)
+let trace_6 = v(n2)
+let trace_7 = v(n39)
+let trace_8 = v(n21)
+wrdata traces.dat trace_0 trace_1 trace_2 trace_3 trace_4 trace_5 trace_6 trace_7 trace_8
+quit
+.endc
+.end

@@ -1,0 +1,9 @@
+{
+  "board": "uno-r3",
+  "components": [
+    {"id": "status", "kind": "led", "pwm": true},
+    {"id": "start", "kind": "button"},
+    {"id": "dial", "kind": "potentiometer"},
+    {"id": "temperature", "kind": "ds18b20"}
+  ]
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpio-planner-mcp"
+version = "0.5.2"
+description = "Explainable Arduino and ESP32 GPIO planning with board and sensor libraries"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1"]
+build = ["platformio==6.1.18"]
+simulation = ["matplotlib>=3.9,<4"]
+
+[project.scripts]
+gpio-mcp = "gpio_mcp.server:main"
+gpio-plan = "gpio_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gpio_mcp = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["generated", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+

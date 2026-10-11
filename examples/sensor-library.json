@@ -1,0 +1,43 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8r8",
+  "components": [
+    {
+      "id": "climate",
+      "kind": "bme280-3v3-i2c"
+    },
+    {
+      "id": "pressure",
+      "kind": "bmp280-3v3-i2c",
+      "address": 119
+    },
+    {
+      "id": "humidity",
+      "kind": "aht20-3v3-i2c"
+    },
+    {
+      "id": "precision",
+      "kind": "sht31-3v3-i2c",
+      "address": 69
+    },
+    {
+      "id": "light",
+      "kind": "bh1750-3v3-i2c"
+    },
+    {
+      "id": "imu",
+      "kind": "mpu6050-3v3-i2c"
+    },
+    {
+      "id": "accel",
+      "kind": "lis3dh-3v3-i2c"
+    },
+    {
+      "id": "ambient",
+      "kind": "veml7700-3v3-i2c"
+    },
+    {
+      "id": "humidity2",
+      "kind": "sht40-3v3-i2c"
+    }
+  ]
+}

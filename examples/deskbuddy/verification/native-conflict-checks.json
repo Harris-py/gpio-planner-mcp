@@ -1,0 +1,50 @@
+[
+  {
+    "name": "PSRAM pin",
+    "ok": false,
+    "errors": [
+      {
+        "code": "incompatible_pin",
+        "signal": "pet.SIG",
+        "pin": "35"
+      }
+    ],
+    "rail_loads_ma": {
+      "3.3": 46.852
+    },
+    "gpio_load_ma": 0
+  },
+  {
+    "name": "USB pin",
+    "ok": false,
+    "errors": [
+      {
+        "code": "incompatible_pin",
+        "signal": "pet.SIG",
+        "pin": "19"
+      }
+    ],
+    "rail_loads_ma": {
+      "3.3": 46.852
+    },
+    "gpio_load_ma": 0
+  },
+  {
+    "name": "button/bus conflict",
+    "ok": false,
+    "errors": [
+      {
+        "code": "pin_conflict",
+        "signals": [
+          "@i2c.SDA",
+          "pet.SIG"
+        ],
+        "pin": "8"
+      }
+    ],
+    "rail_loads_ma": {
+      "3.3": 46.852
+    },
+    "gpio_load_ma": 0
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "adc_bits": 12,
+  "assumptions": [
+    "Electrical scenario only: compiled firmware and MCU instructions are not executed.",
+    "Ideal nominal supplies; GPIO drive resistance 25 ohm; ambient 27 C.",
+    "Rail currents include modeled external loads and GPIO output currents; MCU quiescent current, driver losses, regulator losses and unmodeled onboard parts are excluded.",
+    "Illustrative red LED Shockley model: IS=1e-20 A, N=2, RS=5 ohm, CJO=10 pF; not fitted to a part.",
+    "Button pull-up is nominal 30k Uno / 45k S3, switch 0.1 ohm on / 1e12 ohm off; no bounce.",
+    "Potentiometer is 10k linear with 0.001 ohm endpoint floor; ADC input 1 Gohm + 10 pF.",
+    "Sensor and OLED are constant power-supply current loads with idle released digital pins; no OneWire, I2C, temperature, display or firmware behavior is simulated.",
+    "ADC codes use ideal full-scale logic voltage and 10/12 bits; no calibration or attenuation model.",
+    "climate: 10 mA constant load at 3.3 V.",
+    "pressure: 10 mA constant load at 3.3 V.",
+    "humidity: 10 mA constant load at 3.3 V.",
+    "precision: 10 mA constant load at 3.3 V.",
+    "light: 5 mA constant load at 3.3 V.",
+    "imu: 10 mA constant load at 3.3 V.",
+    "accel: 5 mA constant load at 3.3 V.",
+    "ambient: 5 mA constant load at 3.3 V.",
+    "humidity2: 10 mA constant load at 3.3 V."
+  ],
+  "duration_s": 0.04,
+  "logic_v": 3.3,
+  "maximum_step_s": 4e-05,
+  "signals": [
+    {
+      "name": "rail_3.3_current",
+      "role": "supply_current",
+      "unit": "A",
+      "vector": "-i(vrail_3_3)"
+    },
+    {
+      "name": "rail_5.0_current",
+      "role": "supply_current",
+      "unit": "A",
+      "vector": "-i(vrail_5_0)"
+    },
+    {
+      "name": "climate_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "climate_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "climate_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "pressure_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "pressure_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "pressure_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "humidity_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "humidity_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "humidity_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "precision_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "precision_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "precision_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "light_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "light_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "light_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "imu_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "imu_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "imu_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "accel_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "accel_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "accel_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "ambient_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "ambient_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "ambient_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    },
+    {
+      "name": "humidity2_sda_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n38)"
+    },
+    {
+      "name": "humidity2_scl_voltage",
+      "role": "idle_bus",
+      "unit": "V",
+      "vector": "v(n37)"
+    },
+    {
+      "name": "humidity2_supply_voltage",
+      "role": "supply",
+      "unit": "V",
+      "vector": "v(n22)"
+    }
+  ],
+  "terminal_nodes": {
+    "board:0": "n1",
+    "board:1": "n2",
+    "board:10": "n3",
+    "board:11": "n4",
+    "board:12": "n5",
+    "board:13": "n6",
+    "board:14": "n7",
+    "board:15": "n8",
+    "board:16": "n9",
+    "board:17": "n10",
+    "board:18": "n11",
+    "board:19": "n12",
+    "board:2": "n13",
+    "board:20": "n14",
+    "board:21": "n15",
+    "board:3": "n16",
+    "board:35": "n17",
+    "board:36": "n18",
+    "board:37": "n19",
+    "board:38": "n20",
+    "board:39": "n21",
+    "board:3V3": "n22",
+    "board:4": "n23",
+    "board:40": "n24",
+    "board:41": "n25",
+    "board:42": "n26",
+    "board:43": "n27",
+    "board:44": "n28",
+    "board:45": "n29",
+    "board:46": "n30",
+    "board:47": "n31",
+    "board:48": "n32",
+    "board:5": "n33",
+    "board:5V": "n34",
+    "board:6": "n35",
+    "board:7": "n36",
+    "board:8": "n38",
+    "board:9": "n37",
+    "board:GND": "0",
+    "c_accel:GND": "0",
+    "c_accel:SCL": "n37",
+    "c_accel:SDA": "n38",
+    "c_accel:VCC": "n22",
+    "c_ambient:GND": "0",
+    "c_ambient:SCL": "n37",
+    "c_ambient:SDA": "n38",
+    "c_ambient:VCC": "n22",
+    "c_climate:GND": "0",
+    "c_climate:SCL": "n37",
+    "c_climate:SDA": "n38",
+    "c_climate:VCC": "n22",
+    "c_humidity2:GND": "0",
+    "c_humidity2:SCL": "n37",
+    "c_humidity2:SDA": "n38",
+    "c_humidity2:VCC": "n22",
+    "c_humidity:GND": "0",
+    "c_humidity:SCL": "n37",
+    "c_humidity:SDA": "n38",
+    "c_humidity:VCC": "n22",
+    "c_imu:GND": "0",
+    "c_imu:SCL": "n37",
+    "c_imu:SDA": "n38",
+    "c_imu:VCC": "n22",
+    "c_light:GND": "0",
+    "c_light:SCL": "n37",
+    "c_light:SDA": "n38",
+    "c_light:VCC": "n22",
+    "c_precision:GND": "0",
+    "c_precision:SCL": "n37",
+    "c_precision:SDA": "n38",
+    "c_precision:VCC": "n22",
+    "c_pressure:GND": "0",
+    "c_pressure:SCL": "n37",
+    "c_pressure:SDA": "n38",
+    "c_pressure:VCC": "n22",
+    "r_bus_scl:1": "n22",
+    "r_bus_scl:2": "n37",
+    "r_bus_sda:1": "n22",
+    "r_bus_sda:2": "n38"
+  }
+}

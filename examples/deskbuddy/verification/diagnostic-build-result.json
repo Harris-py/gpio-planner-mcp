@@ -1,0 +1,21 @@
+{
+  "binary_hashes": {
+    ".pio/build/target/bootloader.bin": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+    ".pio/build/target/firmware.bin": "f1f4028986808a17136db76dae9265c368ba7e1287697594f12dabe635788a9b",
+    ".pio/build/target/firmware.elf": "9a3f63a2e39db8636435bcc720150cb8af95a422ba9b4dee3b0f4ba3f5ae5545",
+    ".pio/build/target/partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+  },
+  "exit_code": 0,
+  "ok": true,
+  "source_hashes": {
+    "WIRING.md": "2c30e4dfc5ba152169e66229e7e7bded10c12bf2dd0ce1a6da7ee0442c4fc857",
+    "netlist.json": "7f6c8f5b4471c2786b7dddc8ce0ab9f096fa7ee458a24948eddc33f9b6889016",
+    "plan.json": "c922d19dcdc9dc148884e257d309daecdba281fc95de6ed858647ecc503fd1f9",
+    "platformio.ini": "075e54b9cf6ecb5154d478e33c5a3c88195747c3d1da2f214d1975a937bcb089",
+    "request.json": "9f74fb28ec42121f919ff9ad42eca423fd60a3610c8f797bd3484669bae98520",
+    "sketch/sketch.ino": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+    "src/main.cpp": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+    "wiring.svg": "93f39beba9f35162f363aba0661daf8bde5a0cdb836dd16a47ede4b8df23d94d"
+  },
+  "status": "passed"
+}

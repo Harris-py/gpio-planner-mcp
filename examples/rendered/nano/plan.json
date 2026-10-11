@@ -1,0 +1,170 @@
+{
+  "assignments": {
+    "dial.SIG": "A6",
+    "start.SIG": "2",
+    "status.A": "3",
+    "temperature.DQ": "4"
+  },
+  "assumptions": [
+    "Board powered by USB; all components share ground.",
+    "Power budgets are conservative MVP policies, not a complete electrical sign-off.",
+    "Review exact module, PCB revision, component profile assumptions and actual wiring.",
+    "A6/A7 are analog-only; they have no digital or PWM capabilities.",
+    "Select the old-bootloader reference separately; this build targets the new bootloader.",
+    "D0/D1 reserved for USB UART; D13 has the onboard LED.",
+    "status: Red indicator LED; pessimistic current bound uses Vf=0 and 5% resistor/supply tolerance.",
+    "status: Every LED gets its own external resistor; not for strips or power LEDs.",
+    "start: Internal pull-up; pressed reads LOW; polling, no debounce or ISR.",
+    "dial: 10k, 5% tolerance, endpoints powered at board logic voltage.",
+    "dial: No external analog voltage; rail-to-rail wiper output.",
+    "temperature: External 4.7k pull-up to same logic rail; no parasite power.",
+    "temperature: One probe per pin in this MVP; firmware reads index 0."
+  ],
+  "board": "nano-atmega328p-new-bootloader",
+  "explanations": {
+    "dial.SIG": {
+      "candidates": [
+        "A6"
+      ],
+      "excluded_pins": {
+        "0": "USB UART/programming and serial monitor",
+        "1": "USB UART/programming and serial monitor",
+        "10": "does not support adc",
+        "11": "does not support adc",
+        "12": "does not support adc",
+        "13": "does not support adc",
+        "2": "does not support adc",
+        "3": "does not support adc",
+        "4": "does not support adc",
+        "5": "does not support adc",
+        "6": "does not support adc",
+        "7": "does not support adc",
+        "8": "does not support adc",
+        "9": "does not support adc"
+      },
+      "fixed_by_user": true,
+      "pin": "A6",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "adc"
+    },
+    "start.SIG": {
+      "candidates": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "excluded_pins": {
+        "0": "USB UART/programming and serial monitor",
+        "1": "USB UART/programming and serial monitor",
+        "A6": "does not support digital_in",
+        "A7": "does not support digital_in"
+      },
+      "fixed_by_user": false,
+      "pin": "2",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "digital_in"
+    },
+    "status.A": {
+      "candidates": [
+        "3",
+        "5",
+        "6",
+        "9",
+        "10",
+        "11"
+      ],
+      "excluded_pins": {
+        "0": "USB UART/programming and serial monitor",
+        "1": "USB UART/programming and serial monitor",
+        "12": "does not support pwm",
+        "13": "does not support pwm",
+        "2": "does not support pwm",
+        "4": "does not support pwm",
+        "7": "does not support pwm",
+        "8": "does not support pwm",
+        "A0": "does not support pwm",
+        "A1": "does not support pwm",
+        "A2": "does not support pwm",
+        "A3": "does not support pwm",
+        "A4": "does not support pwm",
+        "A5": "does not support pwm",
+        "A6": "does not support pwm",
+        "A7": "does not support pwm"
+      },
+      "fixed_by_user": false,
+      "pin": "3",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "pwm"
+    },
+    "temperature.DQ": {
+      "candidates": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "excluded_pins": {
+        "0": "USB UART/programming and serial monitor",
+        "1": "USB UART/programming and serial monitor",
+        "A6": "does not support onewire",
+        "A7": "does not support onewire"
+      },
+      "fixed_by_user": false,
+      "pin": "4",
+      "reason": "Compatible exposed pin; respects reservations, unique ownership and bus sharing.",
+      "requires": "onewire"
+    }
+  },
+  "ok": true,
+  "pwm_channels": {
+    "status": 0
+  },
+  "solver": {
+    "algorithm": "MRV backtracking with forward checking",
+    "nodes_visited": 5,
+    "objective": "first feasible, deterministic"
+  },
+  "supplies_v": {
+    "dial": 5.0,
+    "start": 5.0,
+    "status": 5.0,
+    "temperature": 5.0
+  },
+  "validation": {
+    "errors": [],
+    "gpio_load_ma": 8.127,
+    "ok": true,
+    "rail_loads_ma": {
+      "5.0": 11.655
+    }
+  }
+}

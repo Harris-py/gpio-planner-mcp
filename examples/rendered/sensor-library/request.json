@@ -1,0 +1,89 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8r8",
+  "components": [
+    {
+      "address": 118,
+      "id": "climate",
+      "kind": "bme280-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 119,
+      "id": "pressure",
+      "kind": "bmp280-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 56,
+      "id": "humidity",
+      "kind": "aht20-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 69,
+      "id": "precision",
+      "kind": "sht31-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 35,
+      "id": "light",
+      "kind": "bh1750-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 104,
+      "id": "imu",
+      "kind": "mpu6050-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 24,
+      "id": "accel",
+      "kind": "lis3dh-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 16,
+      "id": "ambient",
+      "kind": "veml7700-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 68,
+      "id": "humidity2",
+      "kind": "sht40-3v3-i2c",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    }
+  ],
+  "preserve_jtag": true,
+  "preserve_usb": true,
+  "reserved_pins": []
+}

@@ -1,0 +1,407 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8r8",
+  "connections": [
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_climate:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_climate:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_climate:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_climate:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_pressure:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_pressure:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_pressure:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_pressure:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_humidity:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_humidity:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_humidity:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_humidity:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_precision:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_precision:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_precision:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_precision:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_light:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_light:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_light:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_light:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_imu:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_imu:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_imu:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_imu:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_accel:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_accel:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_accel:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_accel:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_ambient:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_ambient:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_ambient:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_ambient:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_humidity2:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_humidity2:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:8",
+      "to": "c_humidity2:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:9",
+      "to": "c_humidity2:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_sda:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_sda:2",
+      "to": "board:8"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_scl:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_scl:2",
+      "to": "board:9"
+    }
+  ],
+  "format": "gpio-planner-wiring",
+  "parts": [
+    {
+      "id": "board",
+      "label": "Espressif ESP32-S3-DevKitC-1 v1.1 / ESP32-S3-WROOM-1-N8R8",
+      "pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "3V3",
+        "5V",
+        "GND"
+      ],
+      "profile": "esp32-s3-devkitc-1-v1.1-n8r8",
+      "properties": {},
+      "type": "board"
+    },
+    {
+      "id": "c_climate",
+      "label": "climate",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 118
+      },
+      "type": "bme280-3v3-i2c"
+    },
+    {
+      "id": "c_pressure",
+      "label": "pressure",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 119
+      },
+      "type": "bmp280-3v3-i2c"
+    },
+    {
+      "id": "c_humidity",
+      "label": "humidity",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 56
+      },
+      "type": "aht20-3v3-i2c"
+    },
+    {
+      "id": "c_precision",
+      "label": "precision",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 69
+      },
+      "type": "sht31-3v3-i2c"
+    },
+    {
+      "id": "c_light",
+      "label": "light",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 35
+      },
+      "type": "bh1750-3v3-i2c"
+    },
+    {
+      "id": "c_imu",
+      "label": "imu",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 104
+      },
+      "type": "mpu6050-3v3-i2c"
+    },
+    {
+      "id": "c_accel",
+      "label": "accel",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 24
+      },
+      "type": "lis3dh-3v3-i2c"
+    },
+    {
+      "id": "c_ambient",
+      "label": "ambient",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 16
+      },
+      "type": "veml7700-3v3-i2c"
+    },
+    {
+      "id": "c_humidity2",
+      "label": "humidity2",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 68
+      },
+      "type": "sht40-3v3-i2c"
+    },
+    {
+      "id": "r_bus_sda",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "r_bus_scl",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    }
+  ],
+  "schema_version": 1
+}

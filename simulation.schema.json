@@ -1,0 +1,121 @@
+{
+  "$defs": {
+    "ButtonEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "time_ms": {
+          "maximum": 2000,
+          "minimum": 0,
+          "title": "Time Ms",
+          "type": "number"
+        },
+        "pressed": {
+          "title": "Pressed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "time_ms",
+        "pressed"
+      ],
+      "title": "ButtonEvent",
+      "type": "object"
+    },
+    "LEDDrive": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "default": "on",
+          "enum": [
+            "on",
+            "off",
+            "pwm"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "duty": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Duty",
+          "type": "number"
+        },
+        "frequency_hz": {
+          "default": 1000,
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Frequency Hz",
+          "type": "number"
+        }
+      },
+      "title": "LEDDrive",
+      "type": "object"
+    },
+    "PotEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "time_ms": {
+          "maximum": 2000,
+          "minimum": 0,
+          "title": "Time Ms",
+          "type": "number"
+        },
+        "position": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Position",
+          "type": "number"
+        }
+      },
+      "required": [
+        "time_ms",
+        "position"
+      ],
+      "title": "PotEvent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "duration_ms": {
+      "default": 40,
+      "maximum": 2000,
+      "minimum": 1,
+      "title": "Duration Ms",
+      "type": "number"
+    },
+    "leds": {
+      "additionalProperties": {
+        "$ref": "#/$defs/LEDDrive"
+      },
+      "maxProperties": 20,
+      "title": "Leds",
+      "type": "object"
+    },
+    "buttons": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/ButtonEvent"
+        },
+        "type": "array"
+      },
+      "maxProperties": 20,
+      "title": "Buttons",
+      "type": "object"
+    },
+    "potentiometers": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/PotEvent"
+        },
+        "type": "array"
+      },
+      "maxProperties": 20,
+      "title": "Potentiometers",
+      "type": "object"
+    }
+  },
+  "title": "SimulationScenario",
+  "type": "object"
+}

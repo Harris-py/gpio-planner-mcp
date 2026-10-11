@@ -1,0 +1,11 @@
+quantity,part,required_properties,qualification_status
+1,ESP32-S3-DevKitC-1,v1.1 WROOM-1-N8R8; 8 MB flash and 8 MB octal PSRAM,Reference choice; user board pending
+1,SSD1306 OLED module,128x64 I2C 3.3 V; 0x3C; internal reset; no onboard pull-ups under current profile,Exact breakout and schematic pending
+1,BME280 module,3.3 V I2C; 0x76; no onboard pull-ups under current profile,Exact breakout and schematic pending
+1,BH1750FVI module,3.3 V I2C; 0x23; no onboard pull-ups under current profile,Exact breakout and schematic pending
+1,Momentary button,Normally open; two electrical terminals,Choose footprint
+2,4.7 kohm resistor,One shared pull-up pair to 3.3 V,Conditional on reviewed absence of onboard pull-ups
+1,Breadboard,Board width and module clearance sufficient,Measure actual board
+1 set,Jumper wires,Short bus wires and connectors matching headers,Choose after checking headers
+1,USB data cable,Matches USB-to-UART Micro-USB on official reference board,Check actual connector and data capability
+1 optional,Enclosure and standoffs,OLED opening; sensor vents; light opening; USB clearance; insulating mounting,Dimensions pending actual modules

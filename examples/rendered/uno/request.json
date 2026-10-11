@@ -1,0 +1,44 @@
+{
+  "board": "uno-r3",
+  "components": [
+    {
+      "address": 60,
+      "id": "status",
+      "kind": "led",
+      "pins": {},
+      "pwm": true,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 60,
+      "id": "start",
+      "kind": "button",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 60,
+      "id": "dial",
+      "kind": "potentiometer",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    },
+    {
+      "address": 60,
+      "id": "temperature",
+      "kind": "ds18b20",
+      "pins": {},
+      "pwm": false,
+      "resistor_ohms": 680,
+      "supply_v": null
+    }
+  ],
+  "preserve_jtag": true,
+  "preserve_usb": true,
+  "reserved_pins": []
+}

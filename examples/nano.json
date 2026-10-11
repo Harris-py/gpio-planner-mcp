@@ -1,0 +1,25 @@
+{
+  "board": "nano-atmega328p-new-bootloader",
+  "components": [
+    {
+      "id": "status",
+      "kind": "led",
+      "pwm": true
+    },
+    {
+      "id": "start",
+      "kind": "button"
+    },
+    {
+      "id": "dial",
+      "kind": "potentiometer",
+      "pins": {
+        "SIG": "A6"
+      }
+    },
+    {
+      "id": "temperature",
+      "kind": "ds18b20"
+    }
+  ]
+}

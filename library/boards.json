@@ -1,0 +1,5360 @@
+{
+  "library_version": "1.0.0",
+  "entries": {
+    "uno-r3": {
+      "id": "uno-r3",
+      "name": "Arduino Uno R3 / ATmega328P",
+      "logic_v": 5.0,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "D0",
+            "0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_rx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "D1",
+            "1"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_tx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "D2",
+            "2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "D3",
+            "3"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "D4",
+            "4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "D5",
+            "5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "D6",
+            "6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "D7",
+            "7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "D8",
+            "8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "D9",
+            "9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "D10",
+            "10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cs",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "D11",
+            "11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_copi",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "D12",
+            "12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cipo"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "D13",
+            "13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "preference_penalty": 2
+        },
+        {
+          "name": "A0",
+          "aliases": [
+            "D14",
+            "14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A1",
+          "aliases": [
+            "D15",
+            "15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A2",
+          "aliases": [
+            "D16",
+            "16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A3",
+          "aliases": [
+            "D17",
+            "17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A4",
+          "aliases": [
+            "D18",
+            "18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc",
+            "i2c_sda"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A5",
+          "aliases": [
+            "D19",
+            "19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc",
+            "i2c_scl"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://content.arduino.cc/assets/Pinout-UNOrev3_latest.pdf"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        },
+        "3.3": {
+          "pin": "3.3V",
+          "budget_ma": 50,
+          "basis": "Arduino documented limit"
+        }
+      },
+      "gpio_limit_ma": 20,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 6,
+      "ground": "GND",
+      "platform": "atmelavr@5.1.0",
+      "pio_board": "uno",
+      "firmware_suffix": "hex",
+      "fqbn": "arduino:avr:uno",
+      "build_options": [],
+      "notes": [
+        "D14-D19 and A0-A5 name the same physical pads; SDA/SCL duplicate A4/A5.",
+        "D0/D1 stay reserved; D13 has the onboard LED load."
+      ],
+      "family": "avr",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "A4",
+        "A5"
+      ],
+      "native_usb_pins": [],
+      "jtag_pins": [],
+      "adc_unit_policy": null,
+      "adc_bits": 10,
+      "internal_pullup_ohms": 30000,
+      "pwm_default_hz": 490,
+      "pwm_980_pins": [
+        "5",
+        "6"
+      ]
+    },
+    "nano-atmega328p-new-bootloader": {
+      "id": "nano-atmega328p-new-bootloader",
+      "name": "Arduino classic Nano / ATmega328P / 5V 16MHz / new bootloader",
+      "logic_v": 5.0,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "D0",
+            "0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_rx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "D1",
+            "1"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_tx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "D2",
+            "2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "D3",
+            "3"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "D4",
+            "4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "D5",
+            "5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "D6",
+            "6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "D7",
+            "7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "D8",
+            "8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "D9",
+            "9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "D10",
+            "10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cs",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "D11",
+            "11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_copi",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "D12",
+            "12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cipo"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "D13",
+            "13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "preference_penalty": 2
+        },
+        {
+          "name": "A0",
+          "aliases": [
+            "D14",
+            "14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A1",
+          "aliases": [
+            "D15",
+            "15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A2",
+          "aliases": [
+            "D16",
+            "16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A3",
+          "aliases": [
+            "D17",
+            "17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A4",
+          "aliases": [
+            "D18",
+            "18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc",
+            "i2c_sda"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A5",
+          "aliases": [
+            "D19",
+            "19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc",
+            "i2c_scl"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A6",
+          "aliases": [],
+          "capabilities": [
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A7",
+          "aliases": [],
+          "capabilities": [
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf",
+        "https://docs.platformio.org/en/latest/boards/atmelavr/nanoatmega328new.html"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        },
+        "3.3": {
+          "pin": "3.3V",
+          "budget_ma": 50,
+          "basis": "Arduino documented limit"
+        }
+      },
+      "gpio_limit_ma": 20,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 6,
+      "ground": "GND",
+      "platform": "atmelavr@5.1.0",
+      "pio_board": "nanoatmega328new",
+      "firmware_suffix": "hex",
+      "fqbn": "arduino:avr:nano:cpu=atmega328",
+      "build_options": [],
+      "notes": [
+        "A6/A7 are analog-only; they have no digital or PWM capabilities.",
+        "Select the old-bootloader reference separately; this build targets the new bootloader.",
+        "D0/D1 reserved for USB UART; D13 has the onboard LED."
+      ],
+      "family": "avr",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "A4",
+        "A5"
+      ],
+      "native_usb_pins": [],
+      "jtag_pins": [],
+      "adc_unit_policy": null,
+      "adc_bits": 10,
+      "internal_pullup_ohms": 30000,
+      "pwm_default_hz": 490,
+      "pwm_980_pins": [
+        "5",
+        "6"
+      ]
+    },
+    "mega2560-r3": {
+      "id": "mega2560-r3",
+      "name": "Arduino Mega 2560 Rev3 / ATmega2560",
+      "logic_v": 5.0,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "D0",
+            "0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_rx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "D1",
+            "1"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_tx"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "preference_penalty": 0
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "D2",
+            "2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "interrupt"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "D3",
+            "3"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "interrupt"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "D4",
+            "4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "D5",
+            "5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "D6",
+            "6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "D7",
+            "7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "D8",
+            "8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "D9",
+            "9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "D10",
+            "10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "D11",
+            "11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "D12",
+            "12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "D13",
+            "13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 2
+        },
+        {
+          "name": "14",
+          "aliases": [
+            "D14",
+            "14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_tx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "15",
+          "aliases": [
+            "D15",
+            "15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_rx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "16",
+          "aliases": [
+            "D16",
+            "16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_tx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "17",
+          "aliases": [
+            "D17",
+            "17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "uart_rx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "18",
+          "aliases": [
+            "D18",
+            "18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "uart_tx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "19",
+          "aliases": [
+            "D19",
+            "19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "uart_rx"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "20",
+          "aliases": [
+            "D20",
+            "20"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "i2c_sda"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "21",
+          "aliases": [
+            "D21",
+            "21"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "interrupt",
+            "i2c_scl"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "22",
+          "aliases": [
+            "D22",
+            "22"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "23",
+          "aliases": [
+            "D23",
+            "23"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "24",
+          "aliases": [
+            "D24",
+            "24"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "25",
+          "aliases": [
+            "D25",
+            "25"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "26",
+          "aliases": [
+            "D26",
+            "26"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "27",
+          "aliases": [
+            "D27",
+            "27"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "28",
+          "aliases": [
+            "D28",
+            "28"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "29",
+          "aliases": [
+            "D29",
+            "29"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "30",
+          "aliases": [
+            "D30",
+            "30"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "31",
+          "aliases": [
+            "D31",
+            "31"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "32",
+          "aliases": [
+            "D32",
+            "32"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "33",
+          "aliases": [
+            "D33",
+            "33"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "34",
+          "aliases": [
+            "D34",
+            "34"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "35",
+          "aliases": [
+            "D35",
+            "35"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "36",
+          "aliases": [
+            "D36",
+            "36"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "37",
+          "aliases": [
+            "D37",
+            "37"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "38",
+          "aliases": [
+            "D38",
+            "38"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "39",
+          "aliases": [
+            "D39",
+            "39"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "40",
+          "aliases": [
+            "D40",
+            "40"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "41",
+          "aliases": [
+            "D41",
+            "41"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "42",
+          "aliases": [
+            "D42",
+            "42"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "43",
+          "aliases": [
+            "D43",
+            "43"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "44",
+          "aliases": [
+            "D44",
+            "44"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "45",
+          "aliases": [
+            "D45",
+            "45"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "46",
+          "aliases": [
+            "D46",
+            "46"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "47",
+          "aliases": [
+            "D47",
+            "47"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "48",
+          "aliases": [
+            "D48",
+            "48"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "49",
+          "aliases": [
+            "D49",
+            "49"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "50",
+          "aliases": [
+            "D50",
+            "50"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cipo"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "51",
+          "aliases": [
+            "D51",
+            "51"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_copi"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "52",
+          "aliases": [
+            "D52",
+            "52"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "53",
+          "aliases": [
+            "D53",
+            "53"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "spi_cs"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A0",
+          "aliases": [
+            "D54",
+            "54"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A1",
+          "aliases": [
+            "D55",
+            "55"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A2",
+          "aliases": [
+            "D56",
+            "56"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A3",
+          "aliases": [
+            "D57",
+            "57"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A4",
+          "aliases": [
+            "D58",
+            "58"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A5",
+          "aliases": [
+            "D59",
+            "59"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A6",
+          "aliases": [
+            "D60",
+            "60"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A7",
+          "aliases": [
+            "D61",
+            "61"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A8",
+          "aliases": [
+            "D62",
+            "62"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A9",
+          "aliases": [
+            "D63",
+            "63"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A10",
+          "aliases": [
+            "D64",
+            "64"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A11",
+          "aliases": [
+            "D65",
+            "65"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A12",
+          "aliases": [
+            "D66",
+            "66"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A13",
+          "aliases": [
+            "D67",
+            "67"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A14",
+          "aliases": [
+            "D68",
+            "68"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "A15",
+          "aliases": [
+            "D69",
+            "69"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "adc"
+          ],
+          "blocked": null,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://docs.arduino.cc/resources/pinouts/A000067-full-pinout.pdf"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        },
+        "3.3": {
+          "pin": "3.3V",
+          "budget_ma": 50,
+          "basis": "Arduino documented limit"
+        }
+      },
+      "gpio_limit_ma": 20,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 15,
+      "ground": "GND",
+      "platform": "atmelavr@5.1.0",
+      "pio_board": "megaatmega2560",
+      "firmware_suffix": "hex",
+      "fqbn": "arduino:avr:mega:cpu=atmega2560",
+      "build_options": [],
+      "notes": [
+        "SDA/SCL are D20/D21; A0-A15 also name D54-D69.",
+        "D0/D1 stay reserved for programming; the other UART pins remain available.",
+        "40mA aggregate external GPIO current is a conservative policy, not MCU port-group sign-off."
+      ],
+      "family": "avr",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "20",
+        "21"
+      ],
+      "native_usb_pins": [],
+      "jtag_pins": [],
+      "adc_unit_policy": null,
+      "adc_bits": 10,
+      "internal_pullup_ohms": 30000,
+      "pwm_default_hz": 490,
+      "pwm_980_pins": [
+        "4",
+        "13"
+      ]
+    },
+    "esp32-s3-devkitc-1-v1.1-n8r8": {
+      "id": "esp32-s3-devkitc-1-v1.1-n8r8",
+      "name": "Espressif ESP32-S3-DevKitC-1 v1.1 / ESP32-S3-WROOM-1-N8R8",
+      "module": "ESP32-S3-WROOM-1-N8R8",
+      "pcb_revision": "1.1",
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "logic_v": 3.3,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "GPIO0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "GPIO1"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "GPIO2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "GPIO3"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "GPIO4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "GPIO5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "GPIO6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "GPIO7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "GPIO8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "GPIO9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "GPIO10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "GPIO11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "GPIO12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "GPIO13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "14",
+          "aliases": [
+            "GPIO14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "15",
+          "aliases": [
+            "GPIO15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "16",
+          "aliases": [
+            "GPIO16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "17",
+          "aliases": [
+            "GPIO17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "18",
+          "aliases": [
+            "GPIO18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "19",
+          "aliases": [
+            "GPIO19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "20",
+          "aliases": [
+            "GPIO20"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "21",
+          "aliases": [
+            "GPIO21"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "35",
+          "aliases": [
+            "GPIO35"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "N8R8 octal PSRAM internal bus",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "36",
+          "aliases": [
+            "GPIO36"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "N8R8 octal PSRAM internal bus",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "37",
+          "aliases": [
+            "GPIO37"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "N8R8 octal PSRAM internal bus",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "38",
+          "aliases": [
+            "GPIO38"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "v1.1 onboard RGB LED",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "39",
+          "aliases": [
+            "GPIO39"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "40",
+          "aliases": [
+            "GPIO40"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "41",
+          "aliases": [
+            "GPIO41"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "42",
+          "aliases": [
+            "GPIO42"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "43",
+          "aliases": [
+            "GPIO43",
+            "TX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "44",
+          "aliases": [
+            "GPIO44",
+            "RX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "45",
+          "aliases": [
+            "GPIO45"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "46",
+          "aliases": [
+            "GPIO46"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "47",
+          "aliases": [
+            "GPIO47"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "48",
+          "aliases": [
+            "GPIO48"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+        "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/peripherals/gpio.html"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "3.3": {
+          "pin": "3V3",
+          "budget_ma": 100,
+          "basis": "MVP policy; assumes USB power and regulator headroom"
+        },
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        }
+      },
+      "gpio_limit_ma": 10,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 8,
+      "ground": "GND",
+      "platform": "espressif32@6.12.0",
+      "pio_board": "esp32-s3-devkitc-1",
+      "firmware_suffix": "bin",
+      "fqbn": "esp32:esp32:esp32s3:FlashSize=8M,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=default",
+      "build_options": [
+        "board_build.arduino.memory_type = qio_opi",
+        "board_build.psram_type = opi",
+        "board_upload.flash_size = 8MB",
+        "board_build.partitions = default_8MB.csv",
+        "build_flags = -DBOARD_HAS_PSRAM -DARDUINO_USB_CDC_ON_BOOT=0"
+      ],
+      "notes": [
+        "This profile is not interchangeable with v1.0, N8 without PSRAM, or WROOM-2.",
+        "GPIO22-34 are absent from these headers. ADC allocation is restricted to ADC1.",
+        "USB19/20 and JTAG39-42 are reserved by default; strapping/memory pins never override.",
+        "PlatformIO base board is N8: explicit qio_opi overrides configure N8R8."
+      ],
+      "family": "esp32-s3",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "8",
+        "9"
+      ],
+      "native_usb_pins": [
+        "19",
+        "20"
+      ],
+      "jtag_pins": [
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "adc_unit_policy": 1,
+      "adc_bits": 12,
+      "internal_pullup_ohms": 45000,
+      "pwm_default_hz": 5000,
+      "pwm_980_pins": []
+    },
+    "esp32-s3-devkitc-1-v1.1-n8": {
+      "id": "esp32-s3-devkitc-1-v1.1-n8",
+      "name": "Espressif ESP32-S3-DevKitC-1 v1.1 / ESP32-S3-WROOM-1-N8",
+      "module": "ESP32-S3-WROOM-1-N8",
+      "pcb_revision": "1.1",
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "logic_v": 3.3,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "GPIO0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "GPIO1"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "GPIO2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "GPIO3"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "GPIO4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "GPIO5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "GPIO6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "GPIO7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "GPIO8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "GPIO9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "GPIO10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "preference_penalty": 1
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "GPIO11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "GPIO12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "GPIO13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "14",
+          "aliases": [
+            "GPIO14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "15",
+          "aliases": [
+            "GPIO15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "16",
+          "aliases": [
+            "GPIO16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "17",
+          "aliases": [
+            "GPIO17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "18",
+          "aliases": [
+            "GPIO18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "19",
+          "aliases": [
+            "GPIO19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "20",
+          "aliases": [
+            "GPIO20"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "preference_penalty": 1
+        },
+        {
+          "name": "21",
+          "aliases": [
+            "GPIO21"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "35",
+          "aliases": [
+            "GPIO35"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "36",
+          "aliases": [
+            "GPIO36"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "37",
+          "aliases": [
+            "GPIO37"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "38",
+          "aliases": [
+            "GPIO38"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "v1.1 onboard RGB LED",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "39",
+          "aliases": [
+            "GPIO39"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "40",
+          "aliases": [
+            "GPIO40"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "41",
+          "aliases": [
+            "GPIO41"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "42",
+          "aliases": [
+            "GPIO42"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "43",
+          "aliases": [
+            "GPIO43",
+            "TX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "44",
+          "aliases": [
+            "GPIO44",
+            "RX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "45",
+          "aliases": [
+            "GPIO45"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "46",
+          "aliases": [
+            "GPIO46"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo"
+          ],
+          "blocked": "boot strapping pin (MVP conservative exclusion)",
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "47",
+          "aliases": [
+            "GPIO47"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        },
+        {
+          "name": "48",
+          "aliases": [
+            "GPIO48"
+          ],
+          "capabilities": [
+            "digital_in",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "interrupt",
+            "uart_rx",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_cipo",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+        "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/peripherals/gpio.html"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "3.3": {
+          "pin": "3V3",
+          "budget_ma": 100,
+          "basis": "MVP policy; assumes USB power and regulator headroom"
+        },
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        }
+      },
+      "gpio_limit_ma": 10,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 8,
+      "ground": "GND",
+      "platform": "espressif32@6.12.0",
+      "pio_board": "esp32-s3-devkitc-1",
+      "firmware_suffix": "bin",
+      "fqbn": "esp32:esp32:esp32s3:FlashSize=8M,PSRAM=disabled,CDCOnBoot=default",
+      "build_options": [
+        "board_upload.flash_size = 8MB",
+        "board_build.partitions = default_8MB.csv",
+        "build_flags = -DARDUINO_USB_CDC_ON_BOOT=0"
+      ],
+      "notes": [
+        "Exact v1.1 N8 module with no PSRAM; GPIO35-37 do not use an octal PSRAM bus.",
+        "GPIO38 onboard RGB LED stays excluded; USB/JTAG reservations apply."
+      ],
+      "family": "esp32-s3",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "8",
+        "9"
+      ],
+      "native_usb_pins": [
+        "19",
+        "20"
+      ],
+      "jtag_pins": [
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "adc_unit_policy": 1,
+      "adc_bits": 12,
+      "internal_pullup_ohms": 45000,
+      "pwm_default_hz": 5000,
+      "pwm_980_pins": []
+    },
+    "esp32-devkitc-v4-wroom32e-n4": {
+      "id": "esp32-devkitc-v4-wroom32e-n4",
+      "name": "Espressif ESP32-DevKitC V4 / ESP32-WROOM-32E-N4",
+      "module": "ESP32-WROOM-32E-N4",
+      "pcb_revision": "V4",
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "logic_v": 3.3,
+      "pins": [
+        {
+          "name": "0",
+          "aliases": [
+            "GPIO0",
+            "IO0"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (conservative exclusion)",
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "1",
+          "aliases": [
+            "GPIO1",
+            "IO1",
+            "TX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "2",
+          "aliases": [
+            "GPIO2",
+            "IO2"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (conservative exclusion)",
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "3",
+          "aliases": [
+            "GPIO3",
+            "IO3",
+            "RX"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "USB UART/programming and serial monitor",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "4",
+          "aliases": [
+            "GPIO4",
+            "IO4"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "5",
+          "aliases": [
+            "GPIO5",
+            "IO5"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "boot strapping pin (conservative exclusion)",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "6",
+          "aliases": [
+            "GPIO6",
+            "IO6"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "7",
+          "aliases": [
+            "GPIO7",
+            "IO7"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "8",
+          "aliases": [
+            "GPIO8",
+            "IO8"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "9",
+          "aliases": [
+            "GPIO9",
+            "IO9"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "10",
+          "aliases": [
+            "GPIO10",
+            "IO10"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "11",
+          "aliases": [
+            "GPIO11",
+            "IO11"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": "SPI flash bus",
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "12",
+          "aliases": [
+            "GPIO12",
+            "IO12"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (conservative exclusion)",
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "13",
+          "aliases": [
+            "GPIO13",
+            "IO13"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "14",
+          "aliases": [
+            "GPIO14",
+            "IO14"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "15",
+          "aliases": [
+            "GPIO15",
+            "IO15"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": "boot strapping pin (conservative exclusion)",
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "16",
+          "aliases": [
+            "GPIO16",
+            "IO16"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "17",
+          "aliases": [
+            "GPIO17",
+            "IO17"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "18",
+          "aliases": [
+            "GPIO18",
+            "IO18"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "19",
+          "aliases": [
+            "GPIO19",
+            "IO19"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "21",
+          "aliases": [
+            "GPIO21",
+            "IO21"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "22",
+          "aliases": [
+            "GPIO22",
+            "IO22"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "23",
+          "aliases": [
+            "GPIO23",
+            "IO23"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck"
+          ],
+          "blocked": null,
+          "adc_unit": null,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "25",
+          "aliases": [
+            "GPIO25",
+            "IO25"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "26",
+          "aliases": [
+            "GPIO26",
+            "IO26"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "27",
+          "aliases": [
+            "GPIO27",
+            "IO27"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 2,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "32",
+          "aliases": [
+            "GPIO32",
+            "IO32"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "33",
+          "aliases": [
+            "GPIO33",
+            "IO33"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "digital_out",
+            "onewire",
+            "pwm",
+            "i2c_sda",
+            "i2c_scl",
+            "uart_tx",
+            "spi_cs",
+            "spi_copi",
+            "spi_sck",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": true,
+          "preference_penalty": 0
+        },
+        {
+          "name": "34",
+          "aliases": [
+            "GPIO34",
+            "IO34"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": false,
+          "preference_penalty": 0
+        },
+        {
+          "name": "35",
+          "aliases": [
+            "GPIO35",
+            "IO35"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": false,
+          "preference_penalty": 0
+        },
+        {
+          "name": "36",
+          "aliases": [
+            "GPIO36",
+            "IO36",
+            "VP",
+            "SVP"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": false,
+          "preference_penalty": 0
+        },
+        {
+          "name": "39",
+          "aliases": [
+            "GPIO39",
+            "IO39",
+            "VN",
+            "SVN"
+          ],
+          "capabilities": [
+            "digital_in",
+            "interrupt",
+            "uart_rx",
+            "spi_cipo",
+            "adc"
+          ],
+          "blocked": null,
+          "adc_unit": 1,
+          "internal_pullup": false,
+          "preference_penalty": 0
+        }
+      ],
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+        "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html"
+      ],
+      "verified_on": "2026-10-11",
+      "rails": {
+        "3.3": {
+          "pin": "3V3",
+          "budget_ma": 100,
+          "basis": "MVP policy; assumes USB power and regulator headroom"
+        },
+        "5.0": {
+          "pin": "5V",
+          "budget_ma": 100,
+          "basis": "MVP policy under USB power"
+        }
+      },
+      "gpio_limit_ma": 10,
+      "gpio_total_policy_ma": 40,
+      "pwm_channels": 16,
+      "ground": "GND",
+      "platform": "espressif32@6.12.0",
+      "pio_board": "esp32dev",
+      "firmware_suffix": "bin",
+      "fqbn": "esp32:esp32:esp32:FlashSize=4M,PSRAM=disabled",
+      "build_options": [
+        "board_upload.flash_size = 4MB",
+        "board_build.partitions = default.csv"
+      ],
+      "notes": [
+        "Exact WROOM-32E-N4 4MB variant; WROVER memory reservations differ.",
+        "GPIO34-39 are input-only and have no internal pull-ups; 37/38 are not exposed.",
+        "ADC1-only allocation; flash, boot strapping and programming pins stay excluded.",
+        "Default I2C 21/22; external JTAG 12-15 is reserved by default."
+      ],
+      "family": "esp32",
+      "supported": true,
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "support": {
+        "lookup": true,
+        "planning": true,
+        "firmware": true,
+        "simulation": "electrical scenarios"
+      },
+      "i2c_default": [
+        "21",
+        "22"
+      ],
+      "native_usb_pins": [],
+      "jtag_pins": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "adc_unit_policy": 1,
+      "adc_bits": 12,
+      "internal_pullup_ohms": 45000,
+      "pwm_default_hz": 5000,
+      "pwm_980_pins": []
+    },
+    "uno-r4-minima": {
+      "id": "uno-r4-minima",
+      "name": "Arduino Uno R4 Minima",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/uno-r4-minima"
+      ],
+      "notes": [
+        "RA4M1; not pin-electrically interchangeable with AVR Uno."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "uno-r4-wifi": {
+      "id": "uno-r4-wifi",
+      "name": "Arduino Uno R4 WiFi",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/uno-r4-wifi"
+      ],
+      "notes": [
+        "RA4M1 application MCU and onboard ESP32-S3 are different devices."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-atmega328p-old-bootloader": {
+      "id": "nano-atmega328p-old-bootloader",
+      "name": "Arduino classic Nano ATmega328P old bootloader",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano"
+      ],
+      "notes": [
+        "Different upload configuration from the supported new-bootloader Nano."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-every": {
+      "id": "nano-every",
+      "name": "Arduino Nano Every",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano-every"
+      ],
+      "notes": [
+        "ATmega4809 peripheral mapping differs from classic Nano."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-33-iot": {
+      "id": "nano-33-iot",
+      "name": "Arduino Nano 33 IoT",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano-33-iot"
+      ],
+      "notes": [
+        "3.3V SAMD21; reviewed routing and core integration required."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-33-ble-rev2": {
+      "id": "nano-33-ble-rev2",
+      "name": "Arduino Nano 33 BLE Rev2",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano-33-ble-rev2"
+      ],
+      "notes": [
+        "nRF52840; board revision and built-in sensors matter."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-rp2040-connect": {
+      "id": "nano-rp2040-connect",
+      "name": "Arduino Nano RP2040 Connect",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano-rp2040-connect"
+      ],
+      "notes": [
+        "RP2040 plus onboard wireless module and sensors."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "nano-esp32": {
+      "id": "nano-esp32",
+      "name": "Arduino Nano ESP32",
+      "family": "esp32",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/nano-esp32"
+      ],
+      "notes": [
+        "Board pin numbering can differ from raw ESP32-S3 GPIO numbering."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "leonardo": {
+      "id": "leonardo",
+      "name": "Arduino Leonardo",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/leonardo"
+      ],
+      "notes": [
+        "ATmega32U4 native USB; I2C differs from Uno."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "micro": {
+      "id": "micro",
+      "name": "Arduino Micro",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/micro"
+      ],
+      "notes": [
+        "ATmega32U4 native USB; exact exposed pins need integration."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "mkr-zero": {
+      "id": "mkr-zero",
+      "name": "Arduino MKR Zero",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/mkr-zero"
+      ],
+      "notes": [
+        "SAMD21; 3.3V logic and SD pin reservations need review."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "due": {
+      "id": "due",
+      "name": "Arduino Due",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/due"
+      ],
+      "notes": [
+        "SAM3X; 3.3V GPIO and dual USB roles."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "zero": {
+      "id": "zero",
+      "name": "Arduino Zero",
+      "family": "arduino",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.arduino.cc/hardware/zero"
+      ],
+      "notes": [
+        "SAMD21; native USB and debug reservations."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "esp32-devkitc-v4-wroom32e": {
+      "id": "esp32-devkitc-v4-wroom32e",
+      "name": "Espressif ESP32-DevKitC V4 / WROOM-32E",
+      "family": "esp32",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html"
+      ],
+      "notes": [
+        "Exact module flash variant, memory pins and ADC/WiFi restrictions need a profile."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "esp32-c3-devkitm-1": {
+      "id": "esp32-c3-devkitm-1",
+      "name": "Espressif ESP32-C3-DevKitM-1",
+      "family": "esp32",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html"
+      ],
+      "notes": [
+        "C3 GPIO and boot pins are not S3 mappings."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "esp32-c6-devkitc-1": {
+      "id": "esp32-c6-devkitc-1",
+      "name": "Espressif ESP32-C6-DevKitC-1",
+      "family": "esp32",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html"
+      ],
+      "notes": [
+        "Exact flash/module revision and supported core need integration."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "esp32-s2-saola-1": {
+      "id": "esp32-s2-saola-1",
+      "name": "Espressif ESP32-S2-Saola-1",
+      "family": "esp32",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s2/esp32-s2-saola-1/index.html"
+      ],
+      "notes": [
+        "S2 module memory variant and native USB restrictions need review."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "pico": {
+      "id": "pico",
+      "name": "Raspberry Pi Pico",
+      "family": "rp2040",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+      ],
+      "notes": [
+        "RP2040; board numbering and Arduino core selection need integration."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "pico-w": {
+      "id": "pico-w",
+      "name": "Raspberry Pi Pico W",
+      "family": "rp2040",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+      ],
+      "notes": [
+        "Wireless board pin reservations differ from Pico."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "pico-2": {
+      "id": "pico-2",
+      "name": "Raspberry Pi Pico 2",
+      "family": "rp2350",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+      ],
+      "notes": [
+        "RP2350 profile and core integration needed."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    },
+    "pico-2-w": {
+      "id": "pico-2-w",
+      "name": "Raspberry Pi Pico 2 W",
+      "family": "rp2350",
+      "category": "microcontroller",
+      "interface": [
+        "GPIO",
+        "I2C",
+        "SPI",
+        "UART"
+      ],
+      "supported": false,
+      "support": {
+        "lookup": true,
+        "planning": false,
+        "firmware": false,
+        "simulation": false
+      },
+      "logic_v": null,
+      "pins": null,
+      "sources": [
+        "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+      ],
+      "notes": [
+        "RP2350 wireless board variant needs a separate profile."
+      ],
+      "missing": [
+        "Reviewed exposed pin capabilities and aliases",
+        "Reservations and rail policy",
+        "Pinned core/build configuration",
+        "Compile and simulation regression checks"
+      ]
+    }
+  }
+}

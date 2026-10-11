@@ -1,0 +1,178 @@
+{
+  "managed_project_id": "d36d8c8a11f7422a8e2676c029298707",
+  "reference_board_pending_confirmation": true,
+  "request": {
+    "board": "esp32-s3-devkitc-1-v1.1-n8r8",
+    "components": [
+      {
+        "id": "face",
+        "kind": "ssd1306-3v3-i2c",
+        "address": 60
+      },
+      {
+        "id": "climate",
+        "kind": "bme280-3v3-i2c",
+        "address": 118
+      },
+      {
+        "id": "light",
+        "kind": "bh1750-3v3-i2c",
+        "address": 35
+      },
+      {
+        "id": "pet",
+        "kind": "button"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "rail_loads_ma": {
+      "3.3": 46.852
+    },
+    "gpio_load_ma": 0
+  },
+  "diagnostic_compilation": {
+    "ok": true,
+    "status": "passed",
+    "exit_code": 0,
+    "source_hashes": {
+      "request.json": "9f74fb28ec42121f919ff9ad42eca423fd60a3610c8f797bd3484669bae98520",
+      "plan.json": "c922d19dcdc9dc148884e257d309daecdba281fc95de6ed858647ecc503fd1f9",
+      "netlist.json": "7f6c8f5b4471c2786b7dddc8ce0ab9f096fa7ee458a24948eddc33f9b6889016",
+      "wiring.svg": "93f39beba9f35162f363aba0661daf8bde5a0cdb836dd16a47ede4b8df23d94d",
+      "WIRING.md": "2c30e4dfc5ba152169e66229e7e7bded10c12bf2dd0ce1a6da7ee0442c4fc857",
+      "src/main.cpp": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+      "sketch/sketch.ino": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+      "platformio.ini": "075e54b9cf6ecb5154d478e33c5a3c88195747c3d1da2f214d1975a937bcb089"
+    },
+    "binary_hashes": {
+      ".pio/build/target/bootloader.bin": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+      ".pio/build/target/firmware.bin": "f1f4028986808a17136db76dae9265c368ba7e1287697594f12dabe635788a9b",
+      ".pio/build/target/firmware.elf": "9a3f63a2e39db8636435bcc720150cb8af95a422ba9b4dee3b0f4ba3f5ae5545",
+      ".pio/build/target/partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    }
+  },
+  "electrical_simulation": {
+    "ok": true,
+    "status": "passed",
+    "exit_code": 0,
+    "run_id": "a500ce8c2f5d4051a764dfea76236f8f",
+    "source_hashes": {
+      "request.json": "9f74fb28ec42121f919ff9ad42eca423fd60a3610c8f797bd3484669bae98520",
+      "plan.json": "c922d19dcdc9dc148884e257d309daecdba281fc95de6ed858647ecc503fd1f9",
+      "netlist.json": "7f6c8f5b4471c2786b7dddc8ce0ab9f096fa7ee458a24948eddc33f9b6889016",
+      "wiring.svg": "93f39beba9f35162f363aba0661daf8bde5a0cdb836dd16a47ede4b8df23d94d",
+      "WIRING.md": "2c30e4dfc5ba152169e66229e7e7bded10c12bf2dd0ce1a6da7ee0442c4fc857",
+      "src/main.cpp": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+      "sketch/sketch.ino": "88e8b8239422760d94f06c1a8b23ae7e1150d9cd0610f9bf26dc38a09b3d9b22",
+      "platformio.ini": "075e54b9cf6ecb5154d478e33c5a3c88195747c3d1da2f214d1975a937bcb089"
+    },
+    "circuit_sha256": "6fd9eb37022dd3a7c88dd6c29c2b9a4742ff84a53e431fd4baa4a8d5a9ab5cd5",
+    "backend": "ngspice",
+    "backend_version": "******\n** ngspice-41 : Circuit level simulation program\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html\n** Creation Date: Mar 25 2024   19:11:16\n******",
+    "scenario_sha256": "4bef2fe781c9b01e4e25f65506648dc0eb29973116c9270079a820f357133fc3",
+    "scope": "electrical scenario; no firmware or digital protocol execution",
+    "samples": 1042,
+    "measurements": {
+      "rail_3.3_current": {
+        "unit": "A",
+        "minimum": 0.04500000002309999,
+        "maximum": 0.04507333319017073,
+        "time_weighted_mean": 0.04502933328992829,
+        "final": 0.04500000002309999
+      },
+      "rail_5.0_current": {
+        "unit": "A",
+        "minimum": 0,
+        "maximum": 0,
+        "time_weighted_mean": 0,
+        "final": 0
+      },
+      "face_sda_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "face_scl_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "face_supply_voltage": {
+        "unit": "V",
+        "minimum": 3.3000000000000003,
+        "maximum": 3.3000000000000003,
+        "time_weighted_mean": 3.3000000000000003,
+        "final": 3.3000000000000003
+      },
+      "climate_sda_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "climate_scl_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "climate_supply_voltage": {
+        "unit": "V",
+        "minimum": 3.3000000000000003,
+        "maximum": 3.3000000000000003,
+        "time_weighted_mean": 3.3000000000000003,
+        "final": 3.3000000000000003
+      },
+      "light_sda_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "light_scl_voltage": {
+        "unit": "V",
+        "minimum": 3.2999999534700013,
+        "maximum": 3.2999999534700013,
+        "time_weighted_mean": 3.2999999534700013,
+        "final": 3.2999999534700013
+      },
+      "light_supply_voltage": {
+        "unit": "V",
+        "minimum": 3.3000000000000003,
+        "maximum": 3.3000000000000003,
+        "time_weighted_mean": 3.3000000000000003,
+        "final": 3.3000000000000003
+      },
+      "pet_voltage": {
+        "unit": "V",
+        "minimum": 7.333317037073251e-06,
+        "maximum": 3.2999998515000075,
+        "time_weighted_mean": 1.9800028442268192,
+        "final": 3.2999998515000075
+      }
+    },
+    "assumptions": [
+      "Electrical scenario only: compiled firmware and MCU instructions are not executed.",
+      "Ideal nominal supplies; GPIO drive resistance 25 ohm; ambient 27 C.",
+      "Rail currents include modeled external loads and GPIO output currents; MCU quiescent current, driver losses, regulator losses and unmodeled onboard parts are excluded.",
+      "Illustrative red LED Shockley model: IS=1e-20 A, N=2, RS=5 ohm, CJO=10 pF; not fitted to a part.",
+      "Button pull-up is nominal 30k Uno / 45k S3, switch 0.1 ohm on / 1e12 ohm off; no bounce.",
+      "Potentiometer is 10k linear with 0.001 ohm endpoint floor; ADC input 1 Gohm + 10 pF.",
+      "Sensor and OLED are constant power-supply current loads with idle released digital pins; no OneWire, I2C, temperature, display or firmware behavior is simulated.",
+      "ADC codes use ideal full-scale logic voltage and 10/12 bits; no calibration or attenuation model.",
+      "face: 30 mA constant load at 3.3 V.",
+      "climate: 10 mA constant load at 3.3 V.",
+      "light: 5 mA constant load at 3.3 V."
+    ]
+  }
+}

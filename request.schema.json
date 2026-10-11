@@ -1,0 +1,142 @@
+{
+  "$defs": {
+    "Component": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z][a-z0-9_]{0,23}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "led",
+            "button",
+            "potentiometer",
+            "ds18b20",
+            "ssd1306-3v3-i2c",
+            "bme280-3v3-i2c",
+            "bmp280-3v3-i2c",
+            "aht20-3v3-i2c",
+            "sht31-3v3-i2c",
+            "bh1750-3v3-i2c",
+            "mpu6050-3v3-i2c",
+            "lis3dh-3v3-i2c",
+            "veml7700-3v3-i2c",
+            "sht40-3v3-i2c"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "pins": {
+          "additionalProperties": {
+            "maxLength": 12,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxProperties": 4,
+          "title": "Pins",
+          "type": "object"
+        },
+        "supply_v": {
+          "anyOf": [
+            {
+              "enum": [
+                3.3,
+                5.0
+              ],
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supply V"
+        },
+        "pwm": {
+          "default": false,
+          "title": "Pwm",
+          "type": "boolean"
+        },
+        "resistor_ohms": {
+          "default": 680,
+          "maximum": 100000,
+          "minimum": 1,
+          "title": "Resistor Ohms",
+          "type": "integer"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "maximum": 126,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Address"
+        }
+      },
+      "required": [
+        "id",
+        "kind"
+      ],
+      "title": "Component",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "board": {
+      "enum": [
+        "uno-r3",
+        "nano-atmega328p-new-bootloader",
+        "mega2560-r3",
+        "esp32-s3-devkitc-1-v1.1-n8r8",
+        "esp32-s3-devkitc-1-v1.1-n8",
+        "esp32-devkitc-v4-wroom32e-n4"
+      ],
+      "title": "Board",
+      "type": "string"
+    },
+    "components": {
+      "items": {
+        "$ref": "#/$defs/Component"
+      },
+      "maxItems": 20,
+      "minItems": 1,
+      "title": "Components",
+      "type": "array"
+    },
+    "reserved_pins": {
+      "items": {
+        "maxLength": 12,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 90,
+      "title": "Reserved Pins",
+      "type": "array"
+    },
+    "preserve_usb": {
+      "default": true,
+      "title": "Preserve Usb",
+      "type": "boolean"
+    },
+    "preserve_jtag": {
+      "default": true,
+      "title": "Preserve Jtag",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "board",
+    "components"
+  ],
+  "title": "DesignRequest",
+  "type": "object"
+}

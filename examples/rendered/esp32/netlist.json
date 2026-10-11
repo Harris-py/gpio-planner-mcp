@@ -1,0 +1,250 @@
+{
+  "board": "esp32-devkitc-v4-wroom32e-n4",
+  "connections": [
+    {
+      "color": "green",
+      "from": "board:17",
+      "to": "r_status:1"
+    },
+    {
+      "color": "green",
+      "from": "r_status:2",
+      "to": "c_status:ANODE"
+    },
+    {
+      "color": "black",
+      "from": "c_status:CATHODE",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:16",
+      "to": "c_start:1"
+    },
+    {
+      "color": "black",
+      "from": "c_start:2",
+      "to": "board:GND"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_dial:HIGH"
+    },
+    {
+      "color": "black",
+      "from": "c_dial:LOW",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:36",
+      "to": "c_dial:WIPER"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_climate:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_climate:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:21",
+      "to": "c_climate:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:22",
+      "to": "c_climate:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_light:VCC"
+    },
+    {
+      "color": "black",
+      "from": "c_light:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:21",
+      "to": "c_light:SDA"
+    },
+    {
+      "color": "green",
+      "from": "board:22",
+      "to": "c_light:SCL"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_sda:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_sda:2",
+      "to": "board:21"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_bus_scl:1"
+    },
+    {
+      "color": "green",
+      "from": "r_bus_scl:2",
+      "to": "board:22"
+    }
+  ],
+  "format": "gpio-planner-wiring",
+  "parts": [
+    {
+      "id": "board",
+      "label": "Espressif ESP32-DevKitC V4 / ESP32-WROOM-32E-N4",
+      "pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23",
+        "25",
+        "26",
+        "27",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "39",
+        "3V3",
+        "5V",
+        "GND"
+      ],
+      "profile": "esp32-devkitc-v4-wroom32e-n4",
+      "properties": {},
+      "type": "board"
+    },
+    {
+      "id": "c_status",
+      "label": "status",
+      "pins": [
+        "ANODE",
+        "CATHODE"
+      ],
+      "properties": {},
+      "type": "led"
+    },
+    {
+      "id": "r_status",
+      "label": "680 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 680
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "c_start",
+      "label": "start",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {},
+      "type": "button"
+    },
+    {
+      "id": "c_dial",
+      "label": "dial",
+      "pins": [
+        "HIGH",
+        "LOW",
+        "WIPER"
+      ],
+      "properties": {
+        "resistance_ohms": 10000
+      },
+      "type": "potentiometer"
+    },
+    {
+      "id": "c_climate",
+      "label": "climate",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 118
+      },
+      "type": "bme280-3v3-i2c"
+    },
+    {
+      "id": "c_light",
+      "label": "light",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "properties": {
+        "address": 35
+      },
+      "type": "bh1750-3v3-i2c"
+    },
+    {
+      "id": "r_bus_sda",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "r_bus_scl",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    }
+  ],
+  "schema_version": 1
+}

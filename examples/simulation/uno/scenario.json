@@ -1,0 +1,42 @@
+{
+  "buttons": {
+    "start": [
+      {
+        "pressed": false,
+        "time_ms": 0.0
+      },
+      {
+        "pressed": true,
+        "time_ms": 10.0
+      },
+      {
+        "pressed": false,
+        "time_ms": 25.0
+      }
+    ]
+  },
+  "duration_ms": 40.0,
+  "leds": {
+    "status": {
+      "duty": 0.5,
+      "frequency_hz": 250.0,
+      "mode": "pwm"
+    }
+  },
+  "potentiometers": {
+    "dial": [
+      {
+        "position": 0.2,
+        "time_ms": 0.0
+      },
+      {
+        "position": 0.8,
+        "time_ms": 15.0
+      },
+      {
+        "position": 0.5,
+        "time_ms": 30.0
+      }
+    ]
+  }
+}

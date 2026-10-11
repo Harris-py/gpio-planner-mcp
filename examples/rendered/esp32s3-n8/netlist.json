@@ -1,0 +1,190 @@
+{
+  "board": "esp32-s3-devkitc-1-v1.1-n8",
+  "connections": [
+    {
+      "color": "green",
+      "from": "board:35",
+      "to": "r_status:1"
+    },
+    {
+      "color": "green",
+      "from": "r_status:2",
+      "to": "c_status:ANODE"
+    },
+    {
+      "color": "black",
+      "from": "c_status:CATHODE",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:21",
+      "to": "c_start:1"
+    },
+    {
+      "color": "black",
+      "from": "c_start:2",
+      "to": "board:GND"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_dial:HIGH"
+    },
+    {
+      "color": "black",
+      "from": "c_dial:LOW",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:1",
+      "to": "c_dial:WIPER"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "c_temperature:VDD"
+    },
+    {
+      "color": "black",
+      "from": "c_temperature:GND",
+      "to": "board:GND"
+    },
+    {
+      "color": "green",
+      "from": "board:36",
+      "to": "c_temperature:DQ"
+    },
+    {
+      "color": "red",
+      "from": "board:3V3",
+      "to": "r_temperature:1"
+    },
+    {
+      "color": "green",
+      "from": "r_temperature:2",
+      "to": "c_temperature:DQ"
+    }
+  ],
+  "format": "gpio-planner-wiring",
+  "parts": [
+    {
+      "id": "board",
+      "label": "Espressif ESP32-S3-DevKitC-1 v1.1 / ESP32-S3-WROOM-1-N8",
+      "pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "3V3",
+        "5V",
+        "GND"
+      ],
+      "profile": "esp32-s3-devkitc-1-v1.1-n8",
+      "properties": {},
+      "type": "board"
+    },
+    {
+      "id": "c_status",
+      "label": "status",
+      "pins": [
+        "ANODE",
+        "CATHODE"
+      ],
+      "properties": {},
+      "type": "led"
+    },
+    {
+      "id": "r_status",
+      "label": "680 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 680
+      },
+      "type": "resistor"
+    },
+    {
+      "id": "c_start",
+      "label": "start",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {},
+      "type": "button"
+    },
+    {
+      "id": "c_dial",
+      "label": "dial",
+      "pins": [
+        "HIGH",
+        "LOW",
+        "WIPER"
+      ],
+      "properties": {
+        "resistance_ohms": 10000
+      },
+      "type": "potentiometer"
+    },
+    {
+      "id": "c_temperature",
+      "label": "temperature",
+      "pins": [
+        "VDD",
+        "GND",
+        "DQ"
+      ],
+      "properties": {},
+      "type": "ds18b20"
+    },
+    {
+      "id": "r_temperature",
+      "label": "4700 ohm",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "properties": {
+        "resistance_ohms": 4700
+      },
+      "type": "resistor"
+    }
+  ],
+  "schema_version": 1
+}
