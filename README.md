@@ -4,9 +4,9 @@ Picks safe pins for Arduino and ESP32 projects, then draws the wiring and writes
 
 [![GPIO Planner front page](docs/images/cover.webp)](https://harris-py.github.io/projects/gpio-planner.html)
 
-![Wiring diagram made by GPIO Planner for an Arduino Uno](examples/rendered/uno/wiring.svg)
+![Wiring diagram made by GPIO Planner for an ESP32](docs/images/wiring.svg)
 
-*Wiring made by GPIO Planner for an Arduino Uno.*
+*Wiring made by GPIO Planner for an ESP32.*
 
 ## How it works
 
